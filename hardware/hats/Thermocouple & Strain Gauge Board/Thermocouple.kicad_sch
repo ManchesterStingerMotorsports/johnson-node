@@ -1352,7 +1352,7 @@
 	)
 	(rectangle
 		(start 12.7 12.7)
-		(end 140.97 62.23)
+		(end 147.32 62.23)
 		(stroke
 			(width 0)
 			(type default)
@@ -1384,7 +1384,7 @@
 	)
 	(text "90V/V\n~3.78mV/^{o}C Post Amp\nREDO MATH FOR NEW 5V POWER SUPPLY"
 		(exclude_from_sim no)
-		(at 117.348 44.45 0)
+		(at 126.492 44.958 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1402,7 +1402,7 @@
 		(at 26.67 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "388b5bcb-71a2-458e-9532-85729dbf7cbe")
+		(uuid "06d407a8-8743-48d5-bbfc-a531ba420ca3")
 	)
 	(junction
 		(at 44.45 46.99)
@@ -1660,6 +1660,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 46.99) (xy 31.75 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a897ff76-20c1-407a-ab28-a8455e1e3956")
+	)
+	(wire
+		(pts
 			(xy 73.66 48.26) (xy 72.39 48.26)
 		)
 		(stroke
@@ -1687,16 +1697,6 @@
 			(type default)
 		)
 		(uuid "b29a3864-269d-4414-aba2-1cc7cc6110a0")
-	)
-	(wire
-		(pts
-			(xy 22.86 46.99) (xy 26.67 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba7ac199-d45c-40e0-bbe7-185e096f0f4f")
 	)
 	(wire
 		(pts
@@ -1750,7 +1750,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 46.99) (xy 31.75 46.99)
+			(xy 22.86 46.99) (xy 26.67 46.99)
 		)
 		(stroke
 			(width 0)
@@ -1921,7 +1921,7 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
+		(property "MFN" ""
 			(at 110.49 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -1932,7 +1932,7 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
+		(property "MFP" ""
 			(at 110.49 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -1943,7 +1943,7 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
+		(property "S1PN" ""
 			(at 110.49 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -1954,7 +1954,7 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
+		(property "S1PL" ""
 			(at 110.49 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -1965,7 +1965,7 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
+		(property "S1PC" ""
 			(at 110.49 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -1976,7 +1976,29 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
+		(property "S2PN" ""
+			(at 110.49 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" ""
+			(at 110.49 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" ""
 			(at 110.49 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -1997,154 +2019,6 @@
 			(project "Thermocouple"
 				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
 					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 44.45 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "366ab9d3-c701-495d-b15f-bab685584ac4")
-		(property "Reference" "C1"
-			(at 48.26 29.2099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1n"
-			(at 48.26 31.7499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 45.4152 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 44.45 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN (Manufacturer Name)" ""
-			(at 44.45 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP (Manufarcturer Part Number)" ""
-			(at 44.45 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PN (Source 1 Part Number)" ""
-			(at 44.45 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PL (Source 1 Part Link)" ""
-			(at 44.45 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PN (Source 2 Part Number)" ""
-			(at 44.45 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PL (Source 2 Part Link)" ""
-			(at 44.45 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2b05f329-72b8-479d-a286-6ed1d035e16e")
-		)
-		(pin "1"
-			(uuid "ad085ec9-95c8-45c0-8b15-4537a4094203")
-		)
-		(instances
-			(project "Thermocouple"
-				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
-					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -2215,7 +2089,7 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
+		(property "MFN" ""
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2226,7 +2100,7 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
+		(property "MFP" ""
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2237,7 +2111,7 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
+		(property "S1PN" ""
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2248,7 +2122,7 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
+		(property "S1PL" ""
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2259,7 +2133,7 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
+		(property "S1PC" ""
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2270,7 +2144,29 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
+		(property "S2PN" ""
+			(at 92.71 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" ""
+			(at 92.71 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" ""
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2341,7 +2237,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2352,7 +2248,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1 µF ±20% 50V Ceramic Capacitor JB 0603 (1608 Metric)"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2363,7 +2259,7 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
+		(property "MFN" "TDK"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2374,7 +2270,7 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
+		(property "MFP" "C1608JB1H105M080AB"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2385,7 +2281,7 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
+		(property "S2PC" "0.13"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2396,7 +2292,7 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608JB1H105M080AB/3948500"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2407,7 +2303,7 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
+		(property "S2PN" "445-11264-1-ND"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2418,7 +2314,29 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
+		(property "S1PN" ""
+			(at 99.06 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" ""
+			(at 99.06 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" ""
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2439,154 +2357,6 @@
 			(project "Thermocouple"
 				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 44.45 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5aa5999f-4286-46e3-8a6b-03e6d71fd487")
-		(property "Reference" "C2"
-			(at 48.26 39.3699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 48.26 41.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 45.4152 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 44.45 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN (Manufacturer Name)" ""
-			(at 44.45 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP (Manufarcturer Part Number)" ""
-			(at 44.45 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PN (Source 1 Part Number)" ""
-			(at 44.45 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PL (Source 1 Part Link)" ""
-			(at 44.45 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PN (Source 2 Part Number)" ""
-			(at 44.45 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PL (Source 2 Part Link)" ""
-			(at 44.45 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a11b0f74-9b57-4e36-bd16-416230610245")
-		)
-		(pin "1"
-			(uuid "552b7d04-aefc-4259-ad64-33583b76649f")
-		)
-		(instances
-			(project "Thermocouple"
-				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
-					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -2614,7 +2384,7 @@
 				)
 			)
 		)
-		(property "Value" "JST-XA"
+		(property "Value" "Conn_01x02"
 			(at 17.78 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2624,7 +2394,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Custom_MSM:Connector_JST-XA_2POS"
+		(property "Footprint" "Connector_JST:JST_XA_S02B-XASK-1_1x02_P2.50mm_Horizontal"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2635,7 +2405,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst.com/wp-content/uploads/2021/01/eXA-WB-new.pdf"
+		(property "Datasheet" "https://www.mouser.co.uk/datasheet/3/1070/1/eXH.pdf"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2646,7 +2416,7 @@
 				)
 			)
 		)
-		(property "Description" "MSM standard 2-pin JST-XA connector"
+		(property "Description" "Connector Header Through Hole, Right Angle 3 position 0.098\" (2.50mm)"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2657,7 +2427,7 @@
 				)
 			)
 		)
-		(property "MFN" "JST"
+		(property "MFN" "JST Sales America Inc."
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2668,7 +2438,7 @@
 				)
 			)
 		)
-		(property "MFP" "S04B-XASK-1"
+		(property "MFP" "S2B-XH-A"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2679,7 +2449,7 @@
 				)
 			)
 		)
-		(property "S1PN" "306-S04BXASK1LFSN"
+		(property "S1PN" "306-S2B-XH-ALFSN"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2690,7 +2460,7 @@
 				)
 			)
 		)
-		(property "S1PL" "https://mou.sr/3OuTdkh"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/JST-Commercial/S2B-XH-ALFSN?qs=QpmGXVUTftHXDEzeNqqzEQ%3D%3D"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2701,7 +2471,7 @@
 				)
 			)
 		)
-		(property "S1PC" "0.30"
+		(property "S1PC" "0.10"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2712,7 +2482,7 @@
 				)
 			)
 		)
-		(property "S2PN" "455-4090-ND"
+		(property "S2PN" "455-S2B-XH-A-ND"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2723,7 +2493,7 @@
 				)
 			)
 		)
-		(property "S2PL" "https://www.digikey.co.uk/short/t4pbzwbc"
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/S2B-XH-A/1651055"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2734,73 +2504,7 @@
 				)
 			)
 		)
-		(property "S2PC" "0.36"
-			(at 17.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN (Manufacturer Name)" ""
-			(at 17.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP (Manufarcturer Part Number)" ""
-			(at 17.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PN (Source 1 Part Number)" ""
-			(at 17.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PL (Source 1 Part Link)" ""
-			(at 17.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PN (Source 2 Part Number)" ""
-			(at 17.78 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PL (Source 2 Part Link)" ""
+		(property "S2PC" "0.10"
 			(at 17.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2983,154 +2687,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 26.67 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7d07cdba-a7a3-4280-860e-987ec0709a0b")
-		(property "Reference" "R1"
-			(at 29.21 49.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1M"
-			(at 29.21 52.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 24.892 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 26.67 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 26.67 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN (Manufacturer Name)" ""
-			(at 26.67 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP (Manufarcturer Part Number)" ""
-			(at 26.67 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PN (Source 1 Part Number)" ""
-			(at 26.67 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PL (Source 1 Part Link)" ""
-			(at 26.67 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PN (Source 2 Part Number)" ""
-			(at 26.67 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PL (Source 2 Part Link)" ""
-			(at 26.67 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "52d3df4b-ebb4-4f44-a8aa-09bf3e175b3f")
-		)
-		(pin "1"
-			(uuid "80692a3d-58d6-4d0d-afca-c60a48bf0abe")
-		)
-		(instances
-			(project "Thermocouple"
-				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 74.93 29.21 0)
 		(unit 1)
@@ -3251,7 +2807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7F1773272%7FL%7Fpdf%7FEnglish%7FENG_DS_1773272_L.pdf%7F"
 			(at 35.56 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -3262,7 +2818,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "10 kOhms ±0.1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Thin Film"
 			(at 35.56 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -3273,8 +2829,8 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
-			(at 35.56 34.29 0)
+		(property "MFN" "TE Connectivity Passive Product"
+			(at 35.56 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3284,8 +2840,8 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
-			(at 35.56 34.29 0)
+		(property "MFP" "RP73PF1E10KBTD"
+			(at 35.56 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3295,8 +2851,8 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
-			(at 35.56 34.29 0)
+		(property "S1PC" "0.27"
+			(at 35.56 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3306,8 +2862,8 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
-			(at 35.56 34.29 0)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TE-Connectivity-Holsworthy/RP73PF1E10KBTD?qs=r5DSvlrkXmKxfYOoKpKMYA%3D%3D"
+			(at 35.56 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3317,8 +2873,8 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
-			(at 35.56 34.29 0)
+		(property "S1PN" "279-RP73PF1E10KBTD"
+			(at 35.56 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3328,8 +2884,30 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
-			(at 35.56 34.29 0)
+		(property "S2PC" "0.16"
+			(at 35.56 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/te-connectivity-passive-product/RP73PF1E10KBTD/8260957?s=N4IgjCBcoEwAwA4CsVQAcAuUQFUB2AlhgPIBmAsgKYCGAzgK4BOlIANCPdgNbEAWAtrTYh%2BBPNjBxh-agA8JUgL7sAtAlQgAxlFLUANrUrsA9lADa4AOzCwlsDGEwwAZgft4ATgAsjr0gcAuorKIA6QFsy0BLQYxowgQUA"
+			(at 35.56 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "A127415CT-ND"
+			(at 35.56 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3477,7 +3055,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 86.36 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -3488,7 +3066,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10000 pF ±10% 50V Ceramic Capacitor X7R 0603 (1608 Metric)"
 			(at 86.36 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -3499,7 +3077,7 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
+		(property "MFN" "TDK"
 			(at 86.36 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -3510,7 +3088,7 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
+		(property "MFP" "C1608X7R1H103K080AE"
 			(at 86.36 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -3521,7 +3099,7 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
+		(property "S1PC" "0.13"
 			(at 86.36 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -3532,7 +3110,7 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608X7R1H103K080AE?qs=n%2FVzw7c4a0ls%252BavOUph3NA%3D%3D"
 			(at 86.36 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -3543,7 +3121,7 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
+		(property "S1PN" "810-C1608X7R1H103KAE"
 			(at 86.36 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -3554,7 +3132,29 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
+		(property "S2PC" "0.13"
+			(at 86.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608X7R1H103K080AE/4490562"
+			(at 86.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "445-15925-1-ND"
 			(at 86.36 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -3603,7 +3203,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "JST-XA"
+		(property "Value" "Conn_01x03"
 			(at 133.35 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3614,7 +3214,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Custom_MSM:Connector_JST-XA_3POS"
+		(property "Footprint" "Connector_JST:JST_XA_S03B-XASK-1_1x03_P2.50mm_Horizontal"
 			(at 130.81 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3636,7 +3236,7 @@
 				)
 			)
 		)
-		(property "Description" "MSM standard 3-pin JST-XA connector"
+		(property "Description" "Connector Header Through Hole, Right Angle 3 position 0.098\" (2.50mm)"
 			(at 130.81 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3647,7 +3247,7 @@
 				)
 			)
 		)
-		(property "MFN" "JST"
+		(property "MFN" "JST Sales America Inc."
 			(at 130.81 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3680,7 +3280,7 @@
 				)
 			)
 		)
-		(property "S1PL" "https://mou.sr/4tsG9v2"
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/JST-Commercial/S03B-XASK-1LFSN?qs=QpmGXVUTftF7iGY2crvsow%3D%3D"
 			(at 130.81 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3691,7 +3291,7 @@
 				)
 			)
 		)
-		(property "S1PC" "0.20"
+		(property "S1PC" "0.23"
 			(at 130.81 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3826,6 +3426,170 @@
 			(project "Thermocouple"
 				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 44.45 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b05fcf51-dce3-4422-93d5-1b25f78a8859")
+		(property "Reference" "C2"
+			(at 48.26 39.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10n"
+			(at 48.26 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 45.4152 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dcabe772-bc65-4453-ba6c-c9731ebab289")
+		)
+		(pin "1"
+			(uuid "41e00bc2-dcc9-40a0-a96f-d705ba3e2d2e")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 44.45 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1310eab-e39b-4d24-97aa-266eb2dfd870")
+		(property "Reference" "C1"
+			(at 48.26 29.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n"
+			(at 48.26 31.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 45.4152 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "58653342-371c-47d2-9d4e-e8d07bf5df23")
+		)
+		(pin "1"
+			(uuid "b43780a7-842d-4504-9e0e-9e45b1b83500")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -3974,7 +3738,7 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
+		(property "MFN" ""
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3985,7 +3749,7 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
+		(property "MFP" ""
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3996,7 +3760,7 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
+		(property "S1PN" ""
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -4007,7 +3771,7 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
+		(property "S1PL" ""
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -4018,7 +3782,7 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
+		(property "S1PC" ""
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -4029,7 +3793,29 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
+		(property "S2PN" ""
+			(at 96.52 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" ""
+			(at 96.52 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" ""
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -4122,7 +3908,7 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
+		(property "MFN" ""
 			(at 54.61 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4133,7 +3919,7 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
+		(property "MFP" ""
 			(at 54.61 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4144,7 +3930,7 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
+		(property "S1PN" ""
 			(at 54.61 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4155,7 +3941,7 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
+		(property "S1PL" ""
 			(at 54.61 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4166,7 +3952,7 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
+		(property "S1PC" ""
 			(at 54.61 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4177,7 +3963,29 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
+		(property "S2PN" ""
+			(at 54.61 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" ""
+			(at 54.61 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" ""
 			(at 54.61 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4282,6 +4090,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 26.67 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cbb98730-8631-49dc-bf08-77032728e784")
+		(property "Reference" "R1"
+			(at 29.21 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 29.21 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 24.892 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 26.67 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71beffba-75d6-48b9-9740-aff89e9651f9")
+		)
+		(pin "2"
+			(uuid "33db28b3-2c80-43f1-a25c-80ab68c8eeab")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Instrumentation:INA129")
 		(at 69.85 40.64 0)
 		(unit 1)
@@ -4346,72 +4236,6 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" "Texas Instruments"
-			(at 69.85 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP (Manufarcturer Part Number)" "INA129-EP"
-			(at 69.85 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PN (Source 1 Part Number)" "INA129MDREP"
-			(at 69.85 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PL (Source 1 Part Link)" "https://www.ti.com/product/INA129-EP#order-quality"
-			(at 69.85 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PN (Source 2 Part Number)" "INA129P"
-			(at 69.85 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PL (Source 2 Part Link)" "https://uk.farnell.com/texas-instruments/ina129p/ic-amp-instrumentation-pdip8-129/dp/1212414"
-			(at 69.85 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "7"
 			(uuid "9512679a-a3d1-4e51-b78a-414b8b654a11")
 		)
@@ -4456,7 +4280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e527e245-09fb-40c1-8415-c5313bc5d1eb")
+		(uuid "ea085038-cada-487f-8702-9c14f91341e1")
 		(property "Reference" "C3"
 			(at 48.26 49.5299 0)
 			(show_name no)
@@ -4512,77 +4336,11 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP (Manufarcturer Part Number)" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PN (Source 1 Part Number)" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PL (Source 1 Part Link)" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PN (Source 2 Part Number)" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PL (Source 2 Part Link)" ""
-			(at 44.45 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
-			(uuid "f1b676c7-3b5a-44e6-8700-f597e75e5a12")
+			(uuid "fbbb64de-4558-40e6-9e82-37efbec8b83d")
 		)
 		(pin "1"
-			(uuid "6e8ceacf-2945-478c-ac92-a187e15313f3")
+			(uuid "83e74eaf-4365-4c9f-8c19-d4776ae6f341")
 		)
 		(instances
 			(project "Thermocouple"
@@ -4638,7 +4396,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4649,7 +4407,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "4.7 µF ±10% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4660,7 +4418,7 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
+		(property "MFN" "TDK"
 			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4671,7 +4429,7 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
+		(property "MFP" "C1608X5R1E475K080AC"
 			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4682,7 +4440,7 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
+		(property "S1PC" "0.08"
 			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4693,7 +4451,7 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1005X7R1H104K050BB?qs=NRhsANhppD%252BtzMfGq8walg%3D%3D"
 			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4704,7 +4462,7 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
+		(property "S1PN" "810-C1608X6S1H105KAC"
 			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4715,7 +4473,29 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
+		(property "S2PC" "0.07"
+			(at 74.93 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1005X7R1H104K050BB/2443410?s=N4IgTCBcDaIC4BMDWACADAOgIwFcQF0BfIA"
+			(at 74.93 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "445-5932-1-ND"
 			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4862,7 +4642,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7F1773272%7FL%7Fpdf%7FEnglish%7FENG_DS_1773272_L.pdf%7F"
 			(at 35.56 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4873,7 +4653,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "10 kOhms ±0.1% 0.1W, 1/10W Chip Resistor 0402 (1005 Metric) Thin Film"
 			(at 35.56 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4884,8 +4664,8 @@
 				)
 			)
 		)
-		(property "MFN (Manufacturer Name)" ""
-			(at 35.56 46.99 0)
+		(property "MFN" "TE Connectivity Passive Product"
+			(at 35.56 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4895,8 +4675,8 @@
 				)
 			)
 		)
-		(property "MFP (Manufarcturer Part Number)" ""
-			(at 35.56 46.99 0)
+		(property "MFP" "RP73PF1E10KBTD"
+			(at 35.56 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4906,8 +4686,8 @@
 				)
 			)
 		)
-		(property "S1PN (Source 1 Part Number)" ""
-			(at 35.56 46.99 0)
+		(property "S1PC" "0.27"
+			(at 35.56 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4917,8 +4697,8 @@
 				)
 			)
 		)
-		(property "S1PL (Source 1 Part Link)" ""
-			(at 35.56 46.99 0)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TE-Connectivity-Holsworthy/RP73PF1E10KBTD?qs=r5DSvlrkXmKxfYOoKpKMYA%3D%3D"
+			(at 35.56 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4928,8 +4708,8 @@
 				)
 			)
 		)
-		(property "S2PN (Source 2 Part Number)" ""
-			(at 35.56 46.99 0)
+		(property "S1PN" "279-RP73PF1E10KBTD"
+			(at 35.56 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4939,8 +4719,30 @@
 				)
 			)
 		)
-		(property "S2PL (Source 2 Part Link)" ""
-			(at 35.56 46.99 0)
+		(property "S2PC" "0.16"
+			(at 35.56 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/te-connectivity-passive-product/RP73PF1E10KBTD/8260957?s=N4IgjCBcoEwAwA4CsVQAcAuUQFUB2AlhgPIBmAsgKYCGAzgK4BOlIANCPdgNbEAWAtrTYh%2BBPNjBxh-agA8JUgL7sAtAlQgAxlFLUANrUrsA9lADa4AOzCwlsDGEwwAZgft4ATgAsjr0gcAuorKIA6QFsy0BLQYxowgQUA"
+			(at 35.56 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "A127415CT-ND"
+			(at 35.56 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
