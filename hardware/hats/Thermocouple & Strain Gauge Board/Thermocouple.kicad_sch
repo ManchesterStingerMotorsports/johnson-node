@@ -2248,7 +2248,7 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±20% 50V Ceramic Capacitor JB 0603 (1608 Metric)"
+		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2270,7 +2270,7 @@
 				)
 			)
 		)
-		(property "MFP" "C1608JB1H105M080AB"
+		(property "MFP" "C1608X5R1H105K080AB"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2303,7 +2303,7 @@
 				)
 			)
 		)
-		(property "S2PN" "445-11264-1-ND"
+		(property "S2PN" "445-7468-1-ND"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2314,7 +2314,7 @@
 				)
 			)
 		)
-		(property "S1PN" ""
+		(property "S1PN" "810-C1608X5R1H105K"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2325,7 +2325,7 @@
 				)
 			)
 		)
-		(property "S1PL" ""
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608X5R1H105K080AB?qs=NRhsANhppD%252BLmxnPDqAv3A%3D%3D"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2336,7 +2336,7 @@
 				)
 			)
 		)
-		(property "S1PC" ""
+		(property "S1PC" "0.18"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3476,7 +3476,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 44.45 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3487,7 +3487,95 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "C1608C0G1H103K080AA"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.24"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H103K080AA/3951206?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "445-13970-1-ND"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.23"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H103K080AA?qs=6JAMGB%252BEdkxOPVXZYkXgQg%3D%3D"
+			(at 44.45 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "810-C1608C0G1H103KAA"
 			(at 44.45 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3558,7 +3646,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 44.45 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -3569,7 +3657,95 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "C1608C0G1H102K080AA"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H102K080AA/3951205?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "445-13969-1-ND"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.08"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H102K080AA?qs=6JAMGB%252BEdkz6us3GoEOFWA%3D%3D"
+			(at 44.45 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "810-C1608C0G1H102KAA"
 			(at 44.45 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -3716,7 +3892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792651.pdf"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3727,7 +3903,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead"
+		(property "Description" "600 Ohms @ 100 MHz 1 Signal Line Ferrite Bead 0603 (1608 Metric) 1A 200mOhm"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3738,7 +3914,7 @@
 				)
 			)
 		)
-		(property "MFN" ""
+		(property "MFN" "Würth Elektronik"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3749,7 +3925,7 @@
 				)
 			)
 		)
-		(property "MFP" ""
+		(property "MFP" "742792651"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3760,7 +3936,7 @@
 				)
 			)
 		)
-		(property "S1PN" ""
+		(property "S1PN" "710-742792651"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3771,7 +3947,7 @@
 				)
 			)
 		)
-		(property "S1PL" ""
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/742792651?qs=5twSNpOB8IDs0LGakhqBZQ%3D%3D"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3782,7 +3958,7 @@
 				)
 			)
 		)
-		(property "S1PC" ""
+		(property "S1PC" "0.14"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3793,7 +3969,7 @@
 				)
 			)
 		)
-		(property "S2PN" ""
+		(property "S2PN" "732-1593-1-ND"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3804,7 +3980,7 @@
 				)
 			)
 		)
-		(property "S2PL" ""
+		(property "S2PL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/742792651/1639537"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -3815,7 +3991,7 @@
 				)
 			)
 		)
-		(property "S2PC" ""
+		(property "S2PC" "0.14"
 			(at 96.52 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -4112,7 +4288,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1M"
 			(at 29.21 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4134,7 +4310,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 26.67 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4145,7 +4321,62 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
+			(at 26.67 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "YAGEO"
+			(at 26.67 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "RC0603FR-071ML"
+			(at 26.67 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 26.67 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-071ML/726844?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrgAEAsgPIAWAtviALqkAOALlCACqAOwCWvBpjqFs%2BAK4AnQiAC%2BaoA"
+			(at 26.67 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-1.00MHRDKR-ND"
 			(at 26.67 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4214,7 +4445,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina129-ep.pdf?ts=1794324506743&ref_url=https%253A%252F%252Fwww.google.com%252F"
+		(property "Datasheet" "https://www.ti.com/lit/gpn/INA129-EP"
 			(at 72.39 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4226,6 +4457,94 @@
 			)
 		)
 		(property "Description" "Precision, Low Power Instrumentation Amplifier G = 1 + 49.4kOhm/Rg, DIP-8/SOIC-8"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Texas Instruments"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "INA129MDREP"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "595-INA129MDREP"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Texas-Instruments/INA129MDREP?qs=%2Fqzd9s%252BcLd7I%252BEwJSkIllw%3D%3D"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "36.92"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "296-25555-1-ND"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.com/en/products/detail/texas-instruments/INA129MDREP/2195568"
+			(at 69.85 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "48.47"
 			(at 69.85 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4314,7 +4633,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 44.45 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4325,7 +4644,95 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "C1608C0G1H102K080AA"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H102K080AA/3951205?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "445-13969-1-ND"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.08"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H102K080AA?qs=6JAMGB%252BEdkz6us3GoEOFWA%3D%3D"
+			(at 44.45 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "810-C1608C0G1H102KAA"
 			(at 44.45 50.8 0)
 			(hide yes)
 			(show_name no)

@@ -2427,7 +2427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2438,7 +2438,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2454,6 +2454,110 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "19033953-6183-4b5e-ab02-1c18fd3f7acb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51e2f017-7079-478c-9ccb-87924228162d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFP" "C1608C0G1H102K080AA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44407fbd-ee8e-44e1-8b90-ef95716be11d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "391ac4d2-5cbe-431d-88a7-08e7c89ec70b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H102K080AA/3951205?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b6f01a5-178c-4cf1-a06c-6d0a9707a717")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PN" "445-13969-1-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea9f7c83-fb98-40a6-82d9-e1b40f1348bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PC" "0.08"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3ffae1a-f444-41d7-be05-c6f622d078bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H102K080AA?qs=6JAMGB%252BEdkz6us3GoEOFWA%3D%3D"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6219dacb-818f-43d3-9e8d-60fb978c4741")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PN" "810-C1608C0G1H102KAA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34daf5be-8e84-4453-8b2a-0a15c4a08295")
 			(effects
 				(font
 					(size 1 1)
@@ -3222,7 +3326,7 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±20% 50V Ceramic Capacitor JB 0603 (1608 Metric)"
+		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3336,7 +3440,7 @@
 				)
 			)
 		)
-		(property "MFP" "C1608JB1H105M080AB"
+		(property "MFP" "C1608X5R1H105K080AB"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3375,7 +3479,7 @@
 				)
 			)
 		)
-		(property "S2PN" "445-11264-1-ND"
+		(property "S2PN" "445-7468-1-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3388,7 +3492,7 @@
 				)
 			)
 		)
-		(property "S1PN" ""
+		(property "S1PN" "810-C1608X5R1H105K"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3401,7 +3505,7 @@
 				)
 			)
 		)
-		(property "S1PL" ""
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608X5R1H105K080AB?qs=NRhsANhppD%252BLmxnPDqAv3A%3D%3D"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3414,7 +3518,7 @@
 				)
 			)
 		)
-		(property "S1PC" ""
+		(property "S1PC" "0.18"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3550,7 +3654,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792651.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3561,7 +3665,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead"
+		(property "Description" "600 Ohms @ 100 MHz 1 Signal Line Ferrite Bead 0603 (1608 Metric) 1A 200mOhm"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3572,7 +3676,7 @@
 				)
 			)
 		)
-		(property "MFN" ""
+		(property "MFN" "Würth Elektronik"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3585,7 +3689,7 @@
 				)
 			)
 		)
-		(property "MFP" ""
+		(property "MFP" "742792651"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3598,7 +3702,7 @@
 				)
 			)
 		)
-		(property "S1PN" ""
+		(property "S1PN" "710-742792651"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3611,7 +3715,7 @@
 				)
 			)
 		)
-		(property "S1PL" ""
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/742792651?qs=5twSNpOB8IDs0LGakhqBZQ%3D%3D"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3624,7 +3728,7 @@
 				)
 			)
 		)
-		(property "S2PN" ""
+		(property "S2PN" "732-1593-1-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3637,7 +3741,7 @@
 				)
 			)
 		)
-		(property "S2PL" ""
+		(property "S2PL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/742792651/1639537"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3728,7 +3832,7 @@
 				)
 			)
 		)
-		(property "S1PC" ""
+		(property "S1PC" "0.14"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3741,7 +3845,7 @@
 				)
 			)
 		)
-		(property "S2PC" ""
+		(property "S2PC" "0.14"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3886,7 +3990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3897,7 +4001,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "1000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3913,6 +4017,110 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "87be56e5-ddbc-46ee-914d-3e24d236a87f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a69fb57-870a-4aee-b4cc-59399bcb4df8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFP" "C1608C0G1H102K080AA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f7393dc-1f52-4bcc-97bc-5535eaf8052b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "459b85e3-bdc1-49f7-b27a-4c21fce937f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H102K080AA/3951205?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "000fd9cb-2cff-42a0-a483-d4ef294c8e88")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PN" "445-13969-1-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1737615-1b9e-466c-bb8c-f2436c11ccf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PC" "0.08"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b37ac03-e9f1-4dec-ba02-481b5120f023")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H102K080AA?qs=6JAMGB%252BEdkz6us3GoEOFWA%3D%3D"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5954adee-3246-4413-ac86-c60d2385baf7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PN" "810-C1608C0G1H102KAA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10796863-760b-4573-a1f7-b4d8e1d68da6")
 			(effects
 				(font
 					(size 1 1)
@@ -4386,7 +4594,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina129-ep.pdf?ts=1794324506743&ref_url=https%253A%252F%252Fwww.google.com%252F"
+		(property "Datasheet" "https://www.ti.com/lit/gpn/INA129-EP"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4481,6 +4689,110 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5217e1be-32fc-4406-b2bb-09ef767a05bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "Texas Instruments"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2222045a-6160-44fa-9ab7-b7e918f97613")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFP" "INA129MDREP"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1815b1aa-fe35-41d1-ad3c-ecc3867e3673")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PN" "595-INA129MDREP"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f16b8f31-19f3-4fb7-a2ab-6afd4e2d61fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Texas-Instruments/INA129MDREP?qs=%2Fqzd9s%252BcLd7I%252BEwJSkIllw%3D%3D"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf7045e1-f51d-473f-ae2c-0fa38ea6d9b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PC" "36.92"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59a2bcfc-dd21-493c-8de5-ff21e24e3d99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PN" "296-25555-1-ND"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db996dce-1417-4cde-a38d-7cfc6f8058ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.com/en/products/detail/texas-instruments/INA129MDREP/2195568"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84aa1897-42a5-452e-9259-89cd0d5c1013")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PC" "48.47"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fcb6cb9-1095-45f5-a405-33db0445e426")
 			(effects
 				(font
 					(size 1 1)
@@ -5646,7 +5958,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "1M"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "43ecc78a-9663-42aa-b6a1-3206c72d0e3a")
@@ -6254,7 +6566,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6265,7 +6577,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6281,6 +6593,110 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b4169140-7107-4ebc-ad0d-d96e83cea0e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "921c3f8d-2974-4212-a3f8-2e8dfef29a29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFP" "C1608C0G1H103K080AA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59d3f9e0-36c4-4044-b188-48b80745dbd2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PC" "0.24"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad221bad-2f25-414b-b70b-d291b87989e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H103K080AA/3951206?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b97a47d-f3e0-4d4d-bd08-5694d183ece9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S2PN" "445-13970-1-ND"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f19daff-131c-4392-a240-ff082fcf976b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PC" "0.23"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "987c8cbc-80e3-4e8a-8e77-9e86eb0909c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H103K080AA?qs=6JAMGB%252BEdkxOPVXZYkXgQg%3D%3D"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2c36556-5494-42bf-a63d-a484ecc06bde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "S1PN" "810-C1608C0G1H103KAA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4be4522d-6169-4194-8f87-7c3657adab97")
 			(effects
 				(font
 					(size 1 1)
@@ -6395,214 +6811,6 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "c1b01396-a235-49f6-8996-b49281f8087e")
-	)
-	(segment
-		(start 55.934168 61.505832)
-		(end 55.42 62.02)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "1e85fce2-943b-492c-9f64-853ac839b2ec")
-	)
-	(segment
-		(start 62.935 57.895)
-		(end 62.94 57.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "2fe45e86-e66c-4f26-ab7f-a3972b580207")
-	)
-	(segment
-		(start 53.9875 70.535)
-		(end 53.9875 63.4525)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "39ae6415-296e-45e3-a122-922edf58547b")
-	)
-	(segment
-		(start 62.94 57.9)
-		(end 61.34 59.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "55353f88-a244-47e5-af95-da6e72cbc49a")
-	)
-	(segment
-		(start 62.935 56.85)
-		(end 64.42 56.85)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "749a78b9-db9e-4cb2-9d5f-3b8106b2a6da")
-	)
-	(segment
-		(start 64.41 56.85)
-		(end 64.43 56.83)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "802ce6f7-7c65-471e-a215-b7fb7820bdbf")
-	)
-	(segment
-		(start 55.934168 60.625832)
-		(end 55.934168 61.505832)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "89020e7b-5150-4241-a4f0-7ba5387cac95")
-	)
-	(segment
-		(start 61.34 59.5)
-		(end 57.06 59.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "bd5bb40a-183c-4292-a902-b9d1620cd267")
-	)
-	(segment
-		(start 53.9875 63.4525)
-		(end 55.42 62.02)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "cd666c6e-d283-478b-b3ba-fe13feb9c92d")
-	)
-	(segment
-		(start 62.935 56.85)
-		(end 62.935 57.895)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "dcccc643-e2a1-41e2-b276-10f94710dc11")
-	)
-	(segment
-		(start 57.06 59.5)
-		(end 55.934168 60.625832)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1-+)")
-		(uuid "ed397351-6356-4808-ab36-a01e19e934c6")
-	)
-	(segment
-		(start 61.385 56.85)
-		(end 59.89 56.85)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "1a5025d3-fbe3-4f7d-99c1-387952561ef9")
-	)
-	(segment
-		(start 54.58 69.511948)
-		(end 55.2575 70.189448)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "1b4e05cd-9b11-440c-9e49-3f7d7e257e6d")
-	)
-	(segment
-		(start 59.89 56.85)
-		(end 59.89 58.59)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "2374d57b-8578-4f58-b30c-3ffebaf8f762")
-	)
-	(segment
-		(start 59.89 58.59)
-		(end 59.83 58.65)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "47d1e336-1451-44c5-87fe-90ef27b545bd")
-	)
-	(segment
-		(start 54.58 64.698908)
-		(end 54.58 69.511948)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "6ac2fc1c-4787-4171-a567-d25253e12f04")
-	)
-	(segment
-		(start 55.23 70.5075)
-		(end 55.2575 70.535)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "7158c77f-0e86-48c6-8ba1-1abda2b0da93")
-	)
-	(segment
-		(start 55.2575 70.189448)
-		(end 55.2575 70.535)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "9abe49a4-2933-444b-88f5-529788861f83")
-	)
-	(segment
-		(start 55.938908 63.34)
-		(end 54.58 64.698908)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "ace43e90-0635-48cf-8413-d9f5344838b2")
-	)
-	(segment
-		(start 59.83 58.65)
-		(end 59.75 58.57)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U1--)")
-		(uuid "d90c662b-b5e0-4d0d-a406-a1c173f018be")
-	)
-	(via
-		(at 59.83 58.65)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(U1--)")
-		(uuid "08145835-b9a8-40f6-b100-fa6d288575d7")
-	)
-	(via
-		(at 54.5875 67.92)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(U1--)")
-		(uuid "1c52ff37-77a5-4f8b-b943-eb612d9b332d")
-	)
-	(segment
-		(start 58.48 65.68)
-		(end 58.48 60)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(U1--)")
-		(uuid "81cc976f-b0d0-4ae5-9f5e-74e36cb83c58")
-	)
-	(segment
-		(start 58.48 60)
-		(end 59.83 58.65)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(U1--)")
-		(uuid "c5f90444-d3b5-4188-9e59-2a764123469c")
-	)
-	(segment
-		(start 56.24 67.92)
-		(end 58.48 65.68)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(U1--)")
-		(uuid "cec3ca9e-f558-4766-9a9f-744dddc04192")
-	)
-	(segment
-		(start 54.5875 67.92)
-		(end 56.24 67.92)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "Net-(U1--)")
-		(uuid "e5b6c016-35a4-42d0-9fc5-38a956995fb1")
 	)
 	(segment
 		(start 65.29 80.11)
@@ -6995,6 +7203,214 @@
 		(layer "F.Cu")
 		(net "Net-(J4-Pin_2)")
 		(uuid "df4ab331-589b-4566-8e7a-41c98765ac13")
+	)
+	(segment
+		(start 61.385 56.85)
+		(end 59.89 56.85)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "1a5025d3-fbe3-4f7d-99c1-387952561ef9")
+	)
+	(segment
+		(start 54.58 69.511948)
+		(end 55.2575 70.189448)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "1b4e05cd-9b11-440c-9e49-3f7d7e257e6d")
+	)
+	(segment
+		(start 59.89 56.85)
+		(end 59.89 58.59)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "2374d57b-8578-4f58-b30c-3ffebaf8f762")
+	)
+	(segment
+		(start 59.89 58.59)
+		(end 59.83 58.65)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "47d1e336-1451-44c5-87fe-90ef27b545bd")
+	)
+	(segment
+		(start 54.58 64.698908)
+		(end 54.58 69.511948)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "6ac2fc1c-4787-4171-a567-d25253e12f04")
+	)
+	(segment
+		(start 55.23 70.5075)
+		(end 55.2575 70.535)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "7158c77f-0e86-48c6-8ba1-1abda2b0da93")
+	)
+	(segment
+		(start 55.2575 70.189448)
+		(end 55.2575 70.535)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "9abe49a4-2933-444b-88f5-529788861f83")
+	)
+	(segment
+		(start 55.938908 63.34)
+		(end 54.58 64.698908)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "ace43e90-0635-48cf-8413-d9f5344838b2")
+	)
+	(segment
+		(start 59.83 58.65)
+		(end 59.75 58.57)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1--)")
+		(uuid "d90c662b-b5e0-4d0d-a406-a1c173f018be")
+	)
+	(via
+		(at 59.83 58.65)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(U1--)")
+		(uuid "08145835-b9a8-40f6-b100-fa6d288575d7")
+	)
+	(via
+		(at 54.5875 67.92)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(U1--)")
+		(uuid "1c52ff37-77a5-4f8b-b943-eb612d9b332d")
+	)
+	(segment
+		(start 58.48 65.68)
+		(end 58.48 60)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U1--)")
+		(uuid "81cc976f-b0d0-4ae5-9f5e-74e36cb83c58")
+	)
+	(segment
+		(start 58.48 60)
+		(end 59.83 58.65)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U1--)")
+		(uuid "c5f90444-d3b5-4188-9e59-2a764123469c")
+	)
+	(segment
+		(start 56.24 67.92)
+		(end 58.48 65.68)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U1--)")
+		(uuid "cec3ca9e-f558-4766-9a9f-744dddc04192")
+	)
+	(segment
+		(start 54.5875 67.92)
+		(end 56.24 67.92)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U1--)")
+		(uuid "e5b6c016-35a4-42d0-9fc5-38a956995fb1")
+	)
+	(segment
+		(start 55.934168 61.505832)
+		(end 55.42 62.02)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "1e85fce2-943b-492c-9f64-853ac839b2ec")
+	)
+	(segment
+		(start 62.935 57.895)
+		(end 62.94 57.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "2fe45e86-e66c-4f26-ab7f-a3972b580207")
+	)
+	(segment
+		(start 53.9875 70.535)
+		(end 53.9875 63.4525)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "39ae6415-296e-45e3-a122-922edf58547b")
+	)
+	(segment
+		(start 62.94 57.9)
+		(end 61.34 59.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "55353f88-a244-47e5-af95-da6e72cbc49a")
+	)
+	(segment
+		(start 62.935 56.85)
+		(end 64.42 56.85)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "749a78b9-db9e-4cb2-9d5f-3b8106b2a6da")
+	)
+	(segment
+		(start 64.41 56.85)
+		(end 64.43 56.83)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "802ce6f7-7c65-471e-a215-b7fb7820bdbf")
+	)
+	(segment
+		(start 55.934168 60.625832)
+		(end 55.934168 61.505832)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "89020e7b-5150-4241-a4f0-7ba5387cac95")
+	)
+	(segment
+		(start 61.34 59.5)
+		(end 57.06 59.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "bd5bb40a-183c-4292-a902-b9d1620cd267")
+	)
+	(segment
+		(start 53.9875 63.4525)
+		(end 55.42 62.02)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "cd666c6e-d283-478b-b3ba-fe13feb9c92d")
+	)
+	(segment
+		(start 62.935 56.85)
+		(end 62.935 57.895)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "dcccc643-e2a1-41e2-b276-10f94710dc11")
+	)
+	(segment
+		(start 57.06 59.5)
+		(end 55.934168 60.625832)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U1-+)")
+		(uuid "ed397351-6356-4808-ab36-a01e19e934c6")
 	)
 	(segment
 		(start 59.0125 73)
