@@ -136,7 +136,7 @@
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "2a9e79c7-6e9f-4a8e-a4f0-03666e9506c1")
+			(uuid "338a616a-3c87-42f8-bc8e-01de4201d29a")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -149,7 +149,7 @@
 			(at 0 4.15 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "63461a2a-7924-4f62-9704-dd2371e96d51")
+			(uuid "f27c0088-fa3a-47f5-ab81-e4d7ebd93da6")
 			(effects
 				(font
 					(size 1 1)
@@ -161,7 +161,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "72bf8756-d18a-452d-8a76-f7ef6cdfa6d7")
+			(uuid "96600d86-600f-4208-910e-a1ddde04d698")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -172,7 +172,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4eefbea0-23cc-42c0-acb8-0b8a0b69d021")
+			(uuid "0466e899-ffdf-4a9b-bf1c-dee6c0b20a82")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -916,7 +916,7 @@
 			(at 0 -4.15 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "f26263e6-abe1-4dcb-a8a0-1a30977a5b97")
+			(uuid "54213f40-64c1-477b-9a54-4e4d8ff1579a")
 			(effects
 				(font
 					(face "KiCad Font")
@@ -929,7 +929,7 @@
 			(at 0 4.15 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "85af8098-4314-4b22-9d3e-9ff19140f819")
+			(uuid "154112f5-8d62-4447-bf9b-521297eb27c6")
 			(effects
 				(font
 					(size 1 1)
@@ -941,7 +941,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa6bd411-2b1d-4ece-9ea7-1b65588c2094")
+			(uuid "534a9415-0386-462e-84b3-9c5ee74d9bf9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -952,7 +952,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a345f4b3-63d7-4e1f-9fa9-77de97d4d13a")
+			(uuid "52b9d6b0-7696-4edc-9c3b-20d7e682a9a3")
 			(effects
 				(font
 					(size 1.27 1.27)

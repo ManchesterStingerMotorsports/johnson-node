@@ -253,7 +253,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x04"
+		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -273,8 +273,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -305,7 +305,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -338,10 +338,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_1_1"
+			(symbol "Conn_01x03_1_1"
 				(rectangle
 					(start -1.27 3.81)
-					(end 1.27 -6.35)
+					(end 1.27 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -375,17 +375,6 @@
 				(rectangle
 					(start -1.27 -2.413)
 					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -441,24 +430,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1563,8 +1534,8 @@
 		)
 	)
 	(rectangle
-		(start 35.56 12.7)
-		(end 172.72 88.9)
+		(start 15.24 15.24)
+		(end 175.26 99.06)
 		(stroke
 			(width 0)
 			(type default)
@@ -1576,7 +1547,7 @@
 	)
 	(text "Thermocouple w Cold Junction Compensation Amplifier"
 		(exclude_from_sim no)
-		(at 121.412 87.376 0)
+		(at 98.552 97.282 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1586,81 +1557,101 @@
 	)
 	(text "Brake Pad Rubbing thermocouple connected in via JST connector.\nThis may cause issues with cold temp compensation as it is an \nadditional connection, ensure all circuitry is compact to get accurate \ntemp compensation ensuring reading accuracy."
 		(exclude_from_sim no)
-		(at 73.152 93.98 0)
+		(at 15.494 103.886 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "6b8184a8-3689-4959-b72f-7406a85c44df")
 	)
 	(text "90V/V\n~3.78mV/^{o}C Post Amp\nREDO MATH FOR NEW 5V POWER SUPPLY"
 		(exclude_from_sim no)
-		(at 158.496 94.234 0)
+		(at 175.006 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify right)
 		)
 		(uuid "c258e2a7-4fc9-4765-8f78-b6e1029cb711")
 	)
 	(junction
-		(at 100.33 39.37)
+		(at 102.87 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0435f68a-805e-4929-a67f-eb1c493c2616")
 	)
 	(junction
-		(at 48.26 17.78)
+		(at 50.8 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "082c8ccb-dc3d-428a-a613-99fa2eebd98f")
 	)
 	(junction
-		(at 95.25 39.37)
+		(at 97.79 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6eeda2a1-a480-419f-83f3-8ca26b3adc0a")
 	)
 	(junction
-		(at 69.85 67.31)
+		(at 72.39 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "700385fe-a5be-4302-9a09-4a851ebc6779")
 	)
 	(junction
-		(at 124.46 60.96)
+		(at 127 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "77e5bba3-daf2-487f-bc0b-a79f602c71d8")
 	)
 	(junction
-		(at 52.07 67.31)
+		(at 54.61 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "872da9e7-3a7c-4389-86a4-fa08486a7137")
 	)
 	(junction
-		(at 76.2 33.02)
+		(at 54.61 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b53d6159-d8ce-41cc-b5c0-521f298d9210")
+	)
+	(junction
+		(at 78.74 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6e1d7e4-d170-4889-9140-b3d7e2c77fa3")
 	)
 	(junction
-		(at 111.76 39.37)
+		(at 114.3 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be99caa7-7d15-4e9b-93a2-9bb3b268c450")
 	)
 	(junction
-		(at 69.85 54.61)
+		(at 41.91 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c17dbc01-398c-4645-bb31-e9b153618ee1")
+	)
+	(junction
+		(at 30.48 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2bb0df9-2c54-4fc4-9bc8-3f6ec42323a1")
+	)
+	(junction
+		(at 72.39 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7e877d6-c833-405a-bd27-20154844002e")
 	)
 	(wire
 		(pts
-			(xy 48.26 62.23) (xy 48.26 67.31)
+			(xy 50.8 68.58) (xy 50.8 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1670,7 +1661,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 57.15) (xy 87.63 57.15)
+			(xy 82.55 63.5) (xy 90.17 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1680,7 +1671,17 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 60.96) (xy 142.24 60.96)
+			(xy 41.91 24.13) (xy 50.8 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "109a1458-ade8-4305-9057-6e650afedbaa")
+	)
+	(wire
+		(pts
+			(xy 127 67.31) (xy 144.78 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1690,7 +1691,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 29.21) (xy 48.26 33.02)
+			(xy 50.8 35.56) (xy 50.8 39.37)
 		)
 		(stroke
 			(width 0)
@@ -1700,7 +1701,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 25.4) (xy 86.36 25.4)
+			(xy 147.32 31.75) (xy 88.9 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1710,7 +1711,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 46.99) (xy 69.85 41.91)
+			(xy 72.39 53.34) (xy 72.39 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1720,7 +1721,17 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 54.61) (xy 87.63 55.88)
+			(xy 100.33 74.93) (xy 100.33 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1685e0a4-53c9-4a05-b81c-246a60a4e2fa")
+	)
+	(wire
+		(pts
+			(xy 90.17 60.96) (xy 90.17 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1730,7 +1741,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 33.02) (xy 76.2 33.02)
+			(xy 50.8 39.37) (xy 78.74 39.37)
 		)
 		(stroke
 			(width 0)
@@ -1740,7 +1751,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 54.61) (xy 151.13 54.61)
+			(xy 149.86 60.96) (xy 153.67 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1750,7 +1761,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 39.37) (xy 95.25 39.37)
+			(xy 102.87 45.72) (xy 97.79 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1760,7 +1771,17 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 39.37) (xy 95.25 53.34)
+			(xy 30.48 24.13) (xy 30.48 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cde6ebb-1368-4b97-ac89-a7a84c53f682")
+	)
+	(wire
+		(pts
+			(xy 97.79 45.72) (xy 97.79 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1770,7 +1791,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 39.37) (xy 132.08 39.37)
+			(xy 128.27 45.72) (xy 134.62 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1780,7 +1801,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 57.15) (xy 144.78 25.4)
+			(xy 147.32 63.5) (xy 147.32 31.75)
 		)
 		(stroke
 			(width 0)
@@ -1790,7 +1811,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 64.77) (xy 87.63 64.77)
+			(xy 82.55 71.12) (xy 90.17 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1800,17 +1821,27 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 68.58) (xy 95.25 68.58)
+			(xy 34.29 41.91) (xy 34.29 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "462bd58e-34dc-4178-9c3e-373b1881a56f")
+		(uuid "4a926022-0980-48de-ad90-56c641ebd6d9")
 	)
 	(wire
 		(pts
-			(xy 57.15 54.61) (xy 48.26 54.61)
+			(xy 16.51 21.59) (xy 16.51 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d8f6126-ef32-40dc-80ef-31156f63324d")
+	)
+	(wire
+		(pts
+			(xy 59.69 60.96) (xy 50.8 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1820,7 +1851,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 54.61) (xy 69.85 54.61)
+			(xy 67.31 60.96) (xy 72.39 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1830,7 +1861,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 57.15) (xy 144.78 57.15)
+			(xy 153.67 63.5) (xy 147.32 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1840,7 +1871,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 57.15) (xy 87.63 58.42)
+			(xy 90.17 63.5) (xy 90.17 64.77)
 		)
 		(stroke
 			(width 0)
@@ -1850,7 +1881,17 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 39.37) (xy 147.32 54.61)
+			(xy 40.64 24.13) (xy 41.91 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "687bae0c-3a2c-468a-ba19-57be2f64c0bc")
+	)
+	(wire
+		(pts
+			(xy 149.86 45.72) (xy 149.86 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1860,7 +1901,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 54.61) (xy 48.26 59.69)
+			(xy 50.8 60.96) (xy 50.8 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1870,7 +1911,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 39.37) (xy 111.76 39.37)
+			(xy 102.87 45.72) (xy 114.3 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1880,7 +1921,17 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 64.77) (xy 87.63 63.5)
+			(xy 30.48 21.59) (xy 16.51 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a218a4c-a307-4424-93b3-93b2459944ff")
+	)
+	(wire
+		(pts
+			(xy 90.17 71.12) (xy 90.17 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1890,7 +1941,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 54.61) (xy 69.85 57.15)
+			(xy 72.39 60.96) (xy 72.39 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1900,7 +1951,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 67.31) (xy 69.85 67.31)
+			(xy 67.31 73.66) (xy 72.39 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1910,7 +1961,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 39.37) (xy 39.37 39.37)
+			(xy 97.79 45.72) (xy 41.91 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1920,7 +1971,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 39.37) (xy 39.37 17.78)
+			(xy 41.91 45.72) (xy 41.91 24.13)
 		)
 		(stroke
 			(width 0)
@@ -1930,7 +1981,17 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 49.53) (xy 151.13 49.53)
+			(xy 27.94 24.13) (xy 30.48 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2cfc5db-9ebd-4106-8ed2-6152ffa9f25c")
+	)
+	(wire
+		(pts
+			(xy 142.24 55.88) (xy 153.67 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1940,7 +2001,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 41.91) (xy 74.93 41.91)
+			(xy 72.39 48.26) (xy 77.47 48.26)
 		)
 		(stroke
 			(width 0)
@@ -1950,7 +2011,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 60.96) (xy 114.3 60.96)
+			(xy 107.95 67.31) (xy 116.84 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1960,7 +2021,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 67.31) (xy 57.15 67.31)
+			(xy 54.61 73.66) (xy 59.69 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1970,7 +2031,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 17.78) (xy 76.2 17.78)
+			(xy 50.8 24.13) (xy 78.74 24.13)
 		)
 		(stroke
 			(width 0)
@@ -1980,17 +2041,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 68.58) (xy 97.79 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ade639f5-9e26-4882-8b55-9cc96e32eb0a")
-	)
-	(wire
-		(pts
-			(xy 69.85 64.77) (xy 69.85 67.31)
+			(xy 72.39 71.12) (xy 72.39 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2000,7 +2051,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 54.61) (xy 87.63 54.61)
+			(xy 72.39 60.96) (xy 90.17 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2010,7 +2061,27 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 21.59) (xy 48.26 17.78)
+			(xy 54.61 88.9) (xy 100.33 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7d891c5-ba42-4d99-903f-397aa91e7074")
+	)
+	(wire
+		(pts
+			(xy 16.51 41.91) (xy 34.29 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb09bbcf-ff12-4ed8-b141-d6378bcd7184")
+	)
+	(wire
+		(pts
+			(xy 50.8 27.94) (xy 50.8 24.13)
 		)
 		(stroke
 			(width 0)
@@ -2020,7 +2091,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 60.96) (xy 142.24 52.07)
+			(xy 144.78 67.31) (xy 144.78 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2030,7 +2101,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 60.96) (xy 124.46 60.96)
+			(xy 124.46 67.31) (xy 127 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2040,7 +2111,37 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 67.31) (xy 87.63 67.31)
+			(xy 30.48 24.13) (xy 33.02 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccb49233-d2b8-42a0-911f-d79536208003")
+	)
+	(wire
+		(pts
+			(xy 54.61 85.09) (xy 54.61 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5e8092a-672e-4344-896a-4cde26c03ddc")
+	)
+	(wire
+		(pts
+			(xy 34.29 88.9) (xy 54.61 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d673c30d-4d7f-46ad-915a-eb723b5c02a9")
+	)
+	(wire
+		(pts
+			(xy 72.39 73.66) (xy 90.17 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2050,17 +2151,17 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 17.78) (xy 48.26 17.78)
+			(xy 54.61 77.47) (xy 54.61 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e42d99fb-db2e-4c43-b2b4-ffb4d53849ff")
+		(uuid "e8322ebf-800f-4769-9927-692c618205c5")
 	)
 	(wire
 		(pts
-			(xy 142.24 52.07) (xy 151.13 52.07)
+			(xy 144.78 58.42) (xy 153.67 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2070,7 +2171,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 39.37) (xy 147.32 39.37)
+			(xy 142.24 45.72) (xy 149.86 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2080,7 +2181,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 67.31) (xy 52.07 67.31)
+			(xy 50.8 73.66) (xy 54.61 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2090,7 +2191,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 67.31) (xy 87.63 66.04)
+			(xy 90.17 73.66) (xy 90.17 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2100,7 +2201,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 39.37) (xy 118.11 39.37)
+			(xy 114.3 45.72) (xy 120.65 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2109,8 +2210,8 @@
 		(uuid "f7d71da5-a657-462d-8a1c-006dc48033cf")
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 52.07 74.93 0)
+		(lib_id "Device:R")
+		(at 24.13 24.13 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2119,9 +2220,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1689384d-268e-4362-bc67-d4822b661036")
-		(property "Reference" "#PWR01"
-			(at 52.07 81.28 0)
+		(uuid "2de04454-ec37-4abc-9d69-508c92284b69")
+		(property "Reference" "R8"
+			(at 24.13 17.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 24.13 20.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 24.13 22.352 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2131,18 +2252,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 52.07 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 52.07 74.93 0)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 24.13 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2152,8 +2263,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 52.07 74.93 0)
+		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Moisture Resistant Thick Film"
+			(at 24.13 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2163,8 +2274,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 74.93 0)
+		(property "MFN" "YAGEO"
+			(at 24.13 24.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2173,14 +2284,94 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MFP" "RC0603FR-0710KL"
+			(at 24.13 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.08"
+			(at 24.13 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0201FR-0710KL?qs=FLc6udek5PS1AiJCgpc6bQ%3D%3D"
+			(at 24.13 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "603-RC0603FR-0710KL"
+			(at 24.13 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 24.13 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0201FR-0710KL/1948870?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOABgHYAOEAXQIAcAXKEAZXYCcAlgDsA5iAC%2BBALQRoIZJHTZ8RUuHLNJIKQFYE81JlwFikMgCZNWy2ZABPNCJyEABGGoBrF3xxYBWdkI%2BTSA"
+			(at 24.13 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-10.0KMCT-ND"
+			(at 24.13 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1f9501e4-6312-4653-837a-3efeaf2b869f")
 		)
 		(pin "1"
-			(uuid "295a5a99-a506-49e4-8240-d8443fbea9fb")
+			(uuid "694bca2a-00de-4d46-9f16-d12eefec8dd5")
 		)
 		(instances
 			(project "Thermocouple"
 				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
-					(reference "#PWR01")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -2188,7 +2379,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 135.89 39.37 90)
+		(at 138.43 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2199,7 +2390,7 @@
 		(fields_autoplaced yes)
 		(uuid "35430851-15de-42c8-812f-353cc20c70f8")
 		(property "Reference" "R6"
-			(at 135.89 33.02 90)
+			(at 138.43 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2209,7 +2400,7 @@
 			)
 		)
 		(property "Value" "1R"
-			(at 135.89 35.56 90)
+			(at 138.43 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2219,7 +2410,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 135.89 41.148 90)
+			(at 138.43 47.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2230,7 +2421,7 @@
 			)
 		)
 		(property "Datasheet" "https://bourns.com/docs/product-datasheets/pwr6927_8030_8937_a247_b053.pdf?sfvrsn=a60a22f6_3"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2241,7 +2432,7 @@
 			)
 		)
 		(property "Description" "1 Ohms ±1% 3W Chip Resistor Nonstandard Pulse Withstanding Wirewound"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2252,7 +2443,7 @@
 			)
 		)
 		(property "MFN" "Bourns Inc."
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2263,7 +2454,7 @@
 			)
 		)
 		(property "MFP" "PWR6927W1R00FE"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2274,7 +2465,7 @@
 			)
 		)
 		(property "S1PN" "R00FE"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2285,7 +2476,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Bourns/PWR6927W1R00FE?qs=NeOn4crkEut%2Fx7F6xcRhNQ%3D%3D"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2296,7 +2487,7 @@
 			)
 		)
 		(property "S1PC" "1.93"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2307,7 +2498,7 @@
 			)
 		)
 		(property "S2PN" "118-PWR6927W1R00FECT-ND"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2318,7 +2509,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/bourns-inc/PWR6927W1R00FE/25843757?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrgAEA8gBYC2%2BIAuqQA4AuUIAqgDsAltzqYAsoWz4ArgCdCIAL7LSMKiBpgyzGovzD83MvPbKgA"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2329,7 +2520,7 @@
 			)
 		)
 		(property "S2PC" "2.11"
-			(at 135.89 39.37 0)
+			(at 138.43 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2356,7 +2547,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 48.26 25.4 0)
+		(at 50.8 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2366,7 +2557,7 @@
 		(dnp no)
 		(uuid "3a323fdf-c1ef-4e55-a72c-77966e0a5c0c")
 		(property "Reference" "C7"
-			(at 40.64 24.13 0)
+			(at 43.18 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2377,7 +2568,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 40.64 26.67 0)
+			(at 43.18 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2388,7 +2579,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.2252 29.21 0)
+			(at 51.7652 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2399,7 +2590,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 25.4 0)
+			(at 50.8 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2410,7 +2601,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 48.26 25.4 0)
+			(at 50.8 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2437,7 +2628,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 118.11 60.96 90)
+		(at 120.65 67.31 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2448,7 +2639,7 @@
 		(fields_autoplaced yes)
 		(uuid "40ea38e6-b52b-4475-9f7c-86dabbbeabe3")
 		(property "Reference" "R5"
-			(at 118.11 54.61 90)
+			(at 120.65 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2458,7 +2649,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 118.11 57.15 90)
+			(at 120.65 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2468,7 +2659,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 118.11 62.738 90)
+			(at 120.65 69.088 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2479,7 +2670,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AF_51_ROHS_L"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2490,7 +2681,7 @@
 			)
 		)
 		(property "Description" "100 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2501,7 +2692,7 @@
 			)
 		)
 		(property "MFN" "YAGEO"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2512,7 +2703,7 @@
 			)
 		)
 		(property "MFP" "AF0603FR-07100KL"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2523,7 +2714,7 @@
 			)
 		)
 		(property "S1PN" "603-AF0603FR-07100KL"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2534,7 +2725,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/AF0603FR-07100KL?qs=NgbZBzc1CyGfb0HsCE%252BpRw%3D%3D"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2545,7 +2736,7 @@
 			)
 		)
 		(property "S1PC" "0.08"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2556,7 +2747,7 @@
 			)
 		)
 		(property "S2PN" "13-AF0603FR-07100KLCT-ND"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2567,7 +2758,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/AF0603FR-07100KL/5900861?s=N4IgTCBcDaIJ4EMDmBTA9gAgIwAYcGsMAnFAZwEtSAXNIkAXQF8g"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2578,7 +2769,7 @@
 			)
 		)
 		(property "S2PC" "0.08"
-			(at 118.11 60.96 0)
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2604,8 +2795,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 20.32 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4357bfbd-a041-4757-83e2-78d9289c595c")
+		(property "Reference" "#PWR012"
+			(at 20.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 20.32 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebec1f7e-4a67-46b9-a5ab-66d64105d001")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 124.46 64.77 0)
+		(at 127 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2616,7 +2885,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c12aeeb-4c0c-4647-9d24-936f4d3fe7c4")
 		(property "Reference" "C4"
-			(at 128.27 63.4999 0)
+			(at 130.81 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2627,7 +2896,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 128.27 66.0399 0)
+			(at 130.81 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2638,7 +2907,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 125.4252 68.58 0)
+			(at 127.9652 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2649,7 +2918,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2660,7 +2929,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2671,7 +2940,7 @@
 			)
 		)
 		(property "MFN" "TDK"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2682,7 +2951,7 @@
 			)
 		)
 		(property "MFP" "C1608X5R1H105K080AB"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2693,7 +2962,7 @@
 			)
 		)
 		(property "S2PC" "0.13"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2704,7 +2973,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608JB1H105M080AB/3948500"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2715,7 +2984,7 @@
 			)
 		)
 		(property "S2PN" "445-7468-1-ND"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2726,7 +2995,7 @@
 			)
 		)
 		(property "S1PN" "810-C1608X5R1H105K"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2737,7 +3006,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608X5R1H105K080AB?qs=NRhsANhppD%252BLmxnPDqAv3A%3D%3D"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2748,7 +3017,7 @@
 			)
 		)
 		(property "S1PC" "0.18"
-			(at 124.46 64.77 0)
+			(at 127 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2774,96 +3043,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 156.21 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4d7b7238-a420-4935-bc7d-6583d0ce090a")
-		(property "Reference" "J4"
-			(at 158.75 52.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04"
-			(at 158.75 54.6099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 156.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6aa7bc82-c928-4562-9190-b7d85062b868")
-		)
-		(pin "4"
-			(uuid "84532601-45cf-48e4-b5a1-7bbe536d8a09")
-		)
-		(pin "1"
-			(uuid "8982949e-3136-47c8-9803-7e9f9b4bb998")
-		)
-		(pin "3"
-			(uuid "da79e55e-5071-48a7-96cd-9bd4aa05e900")
-		)
-		(instances
-			(project "Thermocouple"
-				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Custom_MSM:Connector_JST-XA_2POS")
-		(at 43.18 62.23 180)
+		(at 45.72 68.58 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2874,7 +3055,7 @@
 		(fields_autoplaced yes)
 		(uuid "67bb9765-feea-48ad-9631-569ceec3cced")
 		(property "Reference" "J1"
-			(at 43.18 53.34 0)
+			(at 45.72 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2884,7 +3065,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 43.18 55.88 0)
+			(at 45.72 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2894,7 +3075,7 @@
 			)
 		)
 		(property "Footprint" "Custom_MSM:F21-tcdirect"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2905,7 +3086,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.co.uk/datasheet/3/1070/1/eXH.pdf"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2916,7 +3097,7 @@
 			)
 		)
 		(property "Description" "Connector Header Through Hole, Right Angle 3 position 0.098\" (2.50mm)"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2927,7 +3108,7 @@
 			)
 		)
 		(property "MFN" "JST Sales America Inc."
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2938,7 +3119,7 @@
 			)
 		)
 		(property "MFP" "S2B-XH-A"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2949,7 +3130,7 @@
 			)
 		)
 		(property "S1PN" "306-S2B-XH-ALFSN"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2960,7 +3141,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/JST-Commercial/S2B-XH-ALFSN?qs=QpmGXVUTftHXDEzeNqqzEQ%3D%3D"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2971,7 +3152,7 @@
 			)
 		)
 		(property "S1PC" "0.10"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2982,7 +3163,7 @@
 			)
 		)
 		(property "S2PN" "455-S2B-XH-A-ND"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2993,7 +3174,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/S2B-XH-A/1651055"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3004,7 +3185,7 @@
 			)
 		)
 		(property "S2PC" "0.10"
-			(at 43.18 62.23 0)
+			(at 45.72 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3031,7 +3212,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 124.46 68.58 0)
+		(at 127 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3042,7 +3223,7 @@
 		(fields_autoplaced yes)
 		(uuid "68d3dca9-14ed-42cf-8d83-7bb6aef1940a")
 		(property "Reference" "#PWR07"
-			(at 124.46 74.93 0)
+			(at 127 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3053,7 +3234,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 124.46 73.66 0)
+			(at 127 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3063,7 +3244,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 68.58 0)
+			(at 127 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3074,7 +3255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 68.58 0)
+			(at 127 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3085,7 +3266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 68.58 0)
+			(at 127 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3108,8 +3289,176 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 36.83 24.13 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71545e22-983c-4ab8-a4d7-2520e7d25a92")
+		(property "Reference" "R7"
+			(at 36.83 17.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 36.83 20.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 36.83 22.352 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 36.83 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Moisture Resistant Thick Film"
+			(at 36.83 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "YAGEO"
+			(at 36.83 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "RC0603FR-0710KL"
+			(at 36.83 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.08"
+			(at 36.83 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0201FR-0710KL?qs=FLc6udek5PS1AiJCgpc6bQ%3D%3D"
+			(at 36.83 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "603-RC0603FR-0710KL"
+			(at 36.83 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.08"
+			(at 36.83 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0201FR-0710KL/1948870?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOABgHYAOEAXQIAcAXKEAZXYCcAlgDsA5iAC%2BBALQRoIZJHTZ8RUuHLNJIKQFYE81JlwFikMgCZNWy2ZABPNCJyEABGGoBrF3xxYBWdkI%2BTSA"
+			(at 36.83 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "311-10.0KMCT-ND"
+			(at 36.83 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "77e9b21b-3bab-4407-b459-c35896217463")
+		)
+		(pin "1"
+			(uuid "c9fc0cf8-a3b6-44b8-bc4d-ccb4ee4ca3f2")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 111.76 46.99 0)
+		(at 114.3 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3120,7 +3469,7 @@
 		(fields_autoplaced yes)
 		(uuid "76c11763-c517-43a3-a66a-939f1ed0beff")
 		(property "Reference" "#PWR010"
-			(at 111.76 53.34 0)
+			(at 114.3 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3131,7 +3480,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 111.76 52.07 0)
+			(at 114.3 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3141,7 +3490,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 46.99 0)
+			(at 114.3 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3152,7 +3501,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 46.99 0)
+			(at 114.3 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3163,7 +3512,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 46.99 0)
+			(at 114.3 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3187,7 +3536,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 100.33 46.99 0)
+		(at 102.87 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3198,7 +3547,7 @@
 		(fields_autoplaced yes)
 		(uuid "84b02c5e-4301-4a1e-b0b6-c4a0a84e6445")
 		(property "Reference" "#PWR08"
-			(at 100.33 53.34 0)
+			(at 102.87 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3209,7 +3558,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 100.33 52.07 0)
+			(at 102.87 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3219,7 +3568,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 46.99 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3230,7 +3579,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 46.99 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3241,7 +3590,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 46.99 0)
+			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3265,7 +3614,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 60.96 54.61 90)
+		(at 63.5 60.96 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3276,7 +3625,7 @@
 		(fields_autoplaced yes)
 		(uuid "9334ac26-ee50-4af4-a4ed-2762386fc8e5")
 		(property "Reference" "R2"
-			(at 60.96 48.26 90)
+			(at 63.5 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3286,7 +3635,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 60.96 50.8 90)
+			(at 63.5 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3296,7 +3645,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 60.96 56.388 90)
+			(at 63.5 62.738 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3307,7 +3656,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 60.96 54.61 0)
+			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3318,7 +3667,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Moisture Resistant Thick Film"
-			(at 60.96 54.61 0)
+			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3329,7 +3678,7 @@
 			)
 		)
 		(property "MFN" "YAGEO"
-			(at 60.96 54.61 90)
+			(at 63.5 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3340,7 +3689,7 @@
 			)
 		)
 		(property "MFP" "RC0603FR-0710KL"
-			(at 60.96 54.61 90)
+			(at 63.5 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3351,7 +3700,7 @@
 			)
 		)
 		(property "S1PC" "0.08"
-			(at 60.96 54.61 90)
+			(at 63.5 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3362,7 +3711,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0201FR-0710KL?qs=FLc6udek5PS1AiJCgpc6bQ%3D%3D"
-			(at 60.96 54.61 90)
+			(at 63.5 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3373,7 +3722,7 @@
 			)
 		)
 		(property "S1PN" "603-RC0603FR-0710KL"
-			(at 60.96 54.61 90)
+			(at 63.5 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3384,7 +3733,7 @@
 			)
 		)
 		(property "S2PC" "0.08"
-			(at 60.96 54.61 90)
+			(at 63.5 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3395,7 +3744,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0201FR-0710KL/1948870?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOABgHYAOEAXQIAcAXKEAZXYCcAlgDsA5iAC%2BBALQRoIZJHTZ8RUuHLNJIKQFYE81JlwFikMgCZNWy2ZABPNCJyEABGGoBrF3xxYBWdkI%2BTSA"
-			(at 60.96 54.61 90)
+			(at 63.5 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3406,7 +3755,7 @@
 			)
 		)
 		(property "S2PN" "311-10.0KMCT-ND"
-			(at 60.96 54.61 90)
+			(at 63.5 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3433,7 +3782,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 74.93 0)
+		(at 72.39 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3444,7 +3793,7 @@
 		(fields_autoplaced yes)
 		(uuid "94172b88-c369-4c07-826b-f4fd984a1794")
 		(property "Reference" "#PWR03"
-			(at 69.85 81.28 0)
+			(at 72.39 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3455,7 +3804,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 80.01 0)
+			(at 72.39 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3465,7 +3814,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 74.93 0)
+			(at 72.39 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3476,7 +3825,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 74.93 0)
+			(at 72.39 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3487,7 +3836,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 74.93 0)
+			(at 72.39 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3511,7 +3860,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 33.02 0)
+		(at 78.74 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3522,7 +3871,7 @@
 		(fields_autoplaced yes)
 		(uuid "a06d5a11-15d3-4ac6-be9c-86db29d8003e")
 		(property "Reference" "#PWR02"
-			(at 76.2 39.37 0)
+			(at 78.74 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3533,7 +3882,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 38.1 0)
+			(at 78.74 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3543,7 +3892,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 33.02 0)
+			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3554,7 +3903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 33.02 0)
+			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3565,7 +3914,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 33.02 0)
+			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3589,7 +3938,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 111.76 43.18 0)
+		(at 114.3 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3600,7 +3949,7 @@
 		(fields_autoplaced yes)
 		(uuid "a30a22ec-107a-4187-a48c-b6292ed12058")
 		(property "Reference" "C5"
-			(at 115.57 41.9099 0)
+			(at 118.11 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3611,7 +3960,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 115.57 44.4499 0)
+			(at 118.11 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3622,7 +3971,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 112.7252 46.99 0)
+			(at 115.2652 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3633,7 +3982,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/specification/mlccspec_commercial_general_midvoltage_en.pdf"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3644,7 +3993,7 @@
 			)
 		)
 		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3655,7 +4004,7 @@
 			)
 		)
 		(property "MFN" "TDK"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3666,7 +4015,7 @@
 			)
 		)
 		(property "MFP" "C1608X5R1E106M080AC"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3677,7 +4026,7 @@
 			)
 		)
 		(property "S1PC" "0.52"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3688,7 +4037,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608X5R1E106M080AC?qs=dfay7wIA1uGdHfZTkqsICA%3D%3D"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3699,7 +4048,7 @@
 			)
 		)
 		(property "S1PN" "810-C1608X5R1E106M"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3710,7 +4059,7 @@
 			)
 		)
 		(property "S2PC" "0.32"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3721,7 +4070,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608X5R1E106M080AC/3648585?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbXAFYBOAJlgHYQBdAgBwBcoQBlNgJwEsAdgHMQAXwJgAbAhDJI6bPiKkQAZhqwZzEO048BI8QWoAGWJVnzFuAsUhkwpgAQBWgGJNWHSCACqgvxsAPIoALI4aFgArrw4xiAAtBDQcqiYtioOILCw5ExiEiD5qSxQYKxlkE6mhUA"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3732,7 +4081,7 @@
 			)
 		)
 		(property "S2PN" "445-9015-1-ND"
-			(at 111.76 43.18 0)
+			(at 114.3 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3758,86 +4107,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 99.06 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "af6da289-c3d2-417d-a191-a343049120df")
-		(property "Reference" "#PWR06"
-			(at 99.06 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 99.06 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6485e17e-22c6-452a-8830-670010dcd2c1")
-		)
-		(instances
-			(project "Thermocouple"
-				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 69.85 60.96 0)
+		(at 30.48 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3846,9 +4117,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b05fcf51-dce3-4422-93d5-1b25f78a8859")
-		(property "Reference" "C2"
-			(at 73.66 59.6899 0)
+		(uuid "ae8c245d-d3ac-4485-9de4-8e8a31e8950f")
+		(property "Reference" "C8"
+			(at 34.29 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3858,8 +4129,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n"
-			(at 73.66 62.2299 0)
+		(property "Value" "10u"
+			(at 34.29 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3870,7 +4141,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 70.8152 64.77 0)
+			(at 31.4452 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3880,8 +4151,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
-			(at 69.85 60.96 0)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/specification/mlccspec_commercial_general_midvoltage_en.pdf"
+			(at 30.48 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3891,8 +4162,8 @@
 				)
 			)
 		)
-		(property "Description" "10000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
-			(at 69.85 60.96 0)
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+			(at 30.48 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3903,7 +4174,177 @@
 			)
 		)
 		(property "MFN" "TDK"
-			(at 69.85 60.96 0)
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "C1608X5R1E106M080AC"
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.52"
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608X5R1E106M080AC?qs=dfay7wIA1uGdHfZTkqsICA%3D%3D"
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "810-C1608X5R1E106M"
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.32"
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608X5R1E106M080AC/3648585?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbXAFYBOAJlgHYQBdAgBwBcoQBlNgJwEsAdgHMQAXwJgAbAhDJI6bPiKkQAZhqwZzEO048BI8QWoAGWJVnzFuAsUhkwpgAQBWgGJNWHSCACqgvxsAPIoALI4aFgArrw4xiAAtBDQcqiYtioOILCw5ExiEiD5qSxQYKxlkE6mhUA"
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "445-9015-1-ND"
+			(at 30.48 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b6673257-7fe1-4d06-beb5-71e69150c4c4")
+		)
+		(pin "1"
+			(uuid "49e96e7a-0688-4447-b530-0e9137ba19fc")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 72.39 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b05fcf51-dce3-4422-93d5-1b25f78a8859")
+		(property "Reference" "C2"
+			(at 76.2 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10n"
+			(at 76.2 68.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 73.3552 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
+			(at 72.39 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
+			(at 72.39 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3914,7 +4355,7 @@
 			)
 		)
 		(property "MFP" "C1608C0G1H103K080AA"
-			(at 69.85 60.96 0)
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3925,7 +4366,7 @@
 			)
 		)
 		(property "S2PC" "0.24"
-			(at 69.85 60.96 0)
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3936,7 +4377,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H103K080AA/3951206?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
-			(at 69.85 60.96 0)
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3947,7 +4388,7 @@
 			)
 		)
 		(property "S2PN" "445-13970-1-ND"
-			(at 69.85 60.96 0)
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3958,7 +4399,7 @@
 			)
 		)
 		(property "S1PC" "0.23"
-			(at 69.85 60.96 0)
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +4410,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H103K080AA?qs=6JAMGB%252BEdkxOPVXZYkXgQg%3D%3D"
-			(at 69.85 60.96 0)
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3980,7 +4421,7 @@
 			)
 		)
 		(property "S1PN" "810-C1608C0G1H103KAA"
-			(at 69.85 60.96 0)
+			(at 72.39 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4007,7 +4448,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 69.85 50.8 0)
+		(at 72.39 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4018,7 +4459,7 @@
 		(fields_autoplaced yes)
 		(uuid "b1310eab-e39b-4d24-97aa-266eb2dfd870")
 		(property "Reference" "C1"
-			(at 73.66 49.5299 0)
+			(at 76.2 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4029,7 +4470,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 73.66 52.0699 0)
+			(at 76.2 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4040,7 +4481,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 70.8152 54.61 0)
+			(at 73.3552 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4051,7 +4492,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4062,7 +4503,7 @@
 			)
 		)
 		(property "Description" "1000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4073,7 +4514,7 @@
 			)
 		)
 		(property "MFN" "TDK"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4084,7 +4525,7 @@
 			)
 		)
 		(property "MFP" "C1608C0G1H102K080AA"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4095,7 +4536,7 @@
 			)
 		)
 		(property "S2PC" "0.08"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4106,7 +4547,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H102K080AA/3951205?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4117,7 +4558,7 @@
 			)
 		)
 		(property "S2PN" "445-13969-1-ND"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4128,7 +4569,7 @@
 			)
 		)
 		(property "S1PC" "0.08"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4139,7 +4580,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H102K080AA?qs=6JAMGB%252BEdkz6us3GoEOFWA%3D%3D"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4150,7 +4591,7 @@
 			)
 		)
 		(property "S1PN" "810-C1608C0G1H102KAA"
-			(at 69.85 50.8 0)
+			(at 72.39 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4176,8 +4617,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 139.7 49.53 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 158.75 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4186,30 +4627,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b9cab304-47b4-489c-8930-713d66ec9fa1")
-		(property "Reference" "#PWR09"
-			(at 139.7 55.88 0)
-			(hide yes)
+		(uuid "b5c51ec4-0ab6-4c2c-9181-2cad251ddb54")
+		(property "Reference" "J4"
+			(at 161.29 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 139.7 54.61 0)
+		(property "Value" "Conn_01x03"
+			(at 161.29 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 49.53 0)
+			(at 158.75 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4220,7 +4662,91 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 49.53 0)
+			(at 158.75 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 158.75 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06ab8b0a-32df-46bc-8a0b-64c66bd51e5d")
+		)
+		(pin "3"
+			(uuid "12399f15-7361-413b-b065-c2fd5e29c9a1")
+		)
+		(pin "2"
+			(uuid "fd52dd20-541c-49bb-b802-f20a45e4e517")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9cab304-47b4-489c-8930-713d66ec9fa1")
+		(property "Reference" "#PWR09"
+			(at 142.24 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 142.24 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4231,7 +4757,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 49.53 0)
+			(at 142.24 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4255,7 +4781,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead")
-		(at 121.92 39.37 90)
+		(at 124.46 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4266,7 +4792,7 @@
 		(fields_autoplaced yes)
 		(uuid "bda029d4-6584-4090-abbc-74ca9565cfa8")
 		(property "Reference" "FB1"
-			(at 121.8692 31.75 90)
+			(at 124.4092 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4276,7 +4802,7 @@
 			)
 		)
 		(property "Value" "600R"
-			(at 121.8692 34.29 90)
+			(at 124.4092 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4286,7 +4812,7 @@
 			)
 		)
 		(property "Footprint" "Custom_MSM:WE-CBF_0805_W4.0"
-			(at 121.92 41.148 90)
+			(at 124.46 47.498 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,7 +4823,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792651.pdf"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4308,7 +4834,7 @@
 			)
 		)
 		(property "Description" "600 Ohms @ 100 MHz 1 Signal Line Ferrite Bead 0603 (1608 Metric) 1A 200mOhm"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4319,7 +4845,7 @@
 			)
 		)
 		(property "MFN" "Würth Elektronik"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4330,7 +4856,7 @@
 			)
 		)
 		(property "MFP" "742792651"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4341,7 +4867,7 @@
 			)
 		)
 		(property "S1PN" "710-742792651"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4352,7 +4878,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/742792651?qs=5twSNpOB8IDs0LGakhqBZQ%3D%3D"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4363,7 +4889,7 @@
 			)
 		)
 		(property "S1PC" "0.14"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4374,7 +4900,7 @@
 			)
 		)
 		(property "S2PN" "732-1593-1-ND"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4385,7 +4911,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/742792651/1639537"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,7 +4922,7 @@
 			)
 		)
 		(property "S2PC" "0.14"
-			(at 121.92 39.37 0)
+			(at 124.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4422,8 +4948,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 30.48 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfad6702-1b20-4fa7-8243-25de942f3f93")
+		(property "Reference" "#PWR013"
+			(at 30.48 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 30.48 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 30.48 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f27febf-4f58-4f9d-bb28-37f69ec020a8")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 80.01 60.96 180)
+		(at 82.55 67.31 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4434,7 +5038,7 @@
 		(fields_autoplaced yes)
 		(uuid "c9aabfcc-032a-4d3c-b372-a8bbf79b4a33")
 		(property "Reference" "R4"
-			(at 82.55 59.6899 0)
+			(at 85.09 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4445,7 +5049,7 @@
 			)
 		)
 		(property "Value" "560"
-			(at 82.55 62.2299 0)
+			(at 85.09 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4456,7 +5060,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 81.788 60.96 90)
+			(at 84.328 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +5071,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +5082,7 @@
 			)
 		)
 		(property "Description" "560 Ohms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4489,7 +5093,7 @@
 			)
 		)
 		(property "MFN" "YAGEO"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4500,7 +5104,7 @@
 			)
 		)
 		(property "MFP" "RC0603FR-07560RL"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4511,7 +5115,7 @@
 			)
 		)
 		(property "S1PN" "603-RC0603FR-07560RL"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4522,7 +5126,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-07560RL?qs=LKcSmNrnyY5StfsYuj85dQ%3D%3D"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4533,7 +5137,7 @@
 			)
 		)
 		(property "S1PC" "0.08"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4544,7 +5148,7 @@
 			)
 		)
 		(property "S2PN" "311-560HRCT-ND"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4555,7 +5159,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-07560RL/727304?s=N4IgTCBcDaIJ4EMDmBTA9gAgKwDYAMGATigM4CWJALmoSALoA0IWUoADlAIxNseSd48AXyFA"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4566,7 +5170,7 @@
 			)
 		)
 		(property "S2PC" "0.08"
-			(at 80.01 60.96 0)
+			(at 82.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4593,7 +5197,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 68.58 0)
+		(at 97.79 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4604,7 +5208,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb066df9-83b1-40cc-ac0a-2520538c32ac")
 		(property "Reference" "#PWR05"
-			(at 93.98 74.93 0)
+			(at 97.79 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4615,7 +5219,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.98 73.66 0)
+			(at 97.79 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4625,7 +5229,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 68.58 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4636,7 +5240,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 68.58 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4647,7 +5251,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 68.58 0)
+			(at 97.79 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4671,7 +5275,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 52.07 71.12 0)
+		(at 54.61 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4682,7 +5286,7 @@
 		(fields_autoplaced yes)
 		(uuid "cbb98730-8631-49dc-bf08-77032728e784")
 		(property "Reference" "R1"
-			(at 54.61 69.8499 0)
+			(at 57.15 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4693,7 +5297,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 54.61 72.3899 0)
+			(at 57.15 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4704,7 +5308,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 50.292 71.12 90)
+			(at 52.832 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4715,7 +5319,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4726,7 +5330,7 @@
 			)
 		)
 		(property "Description" "1 MOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4737,7 +5341,7 @@
 			)
 		)
 		(property "MFN" "YAGEO"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4748,7 +5352,7 @@
 			)
 		)
 		(property "MFP" "RC0603FR-071ML"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4759,7 +5363,7 @@
 			)
 		)
 		(property "S2PC" "0.08"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4770,7 +5374,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0603FR-071ML/726844?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrgAEAsgPIAWAtviALqkAOALlCACqAOwCWvBpjqFs%2BAK4AnQiAC%2BaoA"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4781,7 +5385,7 @@
 			)
 		)
 		(property "S2PN" "311-1.00MHRDKR-ND"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4792,7 +5396,7 @@
 			)
 		)
 		(property "S1PC" "0.08"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4803,7 +5407,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0603FR-071ML?qs=VU8sRB4EgwDPceeQKB324w%3D%3D"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4814,7 +5418,7 @@
 			)
 		)
 		(property "S1PN" "603-RC0603FR-071ML"
-			(at 52.07 71.12 0)
+			(at 54.61 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4841,7 +5445,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Instrumentation:INA129")
-		(at 95.25 60.96 0)
+		(at 97.79 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4852,7 +5456,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0877be2-0904-4ca7-b0ab-f4e5e9122533")
 		(property "Reference" "U1"
-			(at 107.95 54.5398 0)
+			(at 110.49 60.8898 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4862,7 +5466,7 @@
 			)
 		)
 		(property "Value" "INA129-EP"
-			(at 107.95 57.0798 0)
+			(at 110.49 63.4298 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4872,7 +5476,7 @@
 			)
 		)
 		(property "Footprint" "Custom_MSM:Opamp_Dual_SOIC-8"
-			(at 97.79 60.96 0)
+			(at 100.33 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4883,7 +5487,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/gpn/INA129-EP"
-			(at 97.79 60.96 0)
+			(at 100.33 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4894,7 +5498,7 @@
 			)
 		)
 		(property "Description" "Precision, Low Power Instrumentation Amplifier G = 1 + 49.4kOhm/Rg, DIP-8/SOIC-8"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4905,7 +5509,7 @@
 			)
 		)
 		(property "MFN" "Texas Instruments"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4916,7 +5520,7 @@
 			)
 		)
 		(property "MFP" "INA129MDREP"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4927,7 +5531,7 @@
 			)
 		)
 		(property "S1PN" "595-INA129MDREP"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4938,7 +5542,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/Texas-Instruments/INA129MDREP?qs=%2Fqzd9s%252BcLd7I%252BEwJSkIllw%3D%3D"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4949,7 +5553,7 @@
 			)
 		)
 		(property "S1PC" "36.92"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4960,7 +5564,7 @@
 			)
 		)
 		(property "S2PN" "296-25555-1-ND"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4971,7 +5575,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.com/en/products/detail/texas-instruments/INA129MDREP/2195568"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4982,7 +5586,7 @@
 			)
 		)
 		(property "S2PC" "48.47"
-			(at 95.25 60.96 0)
+			(at 97.79 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5027,7 +5631,7 @@
 	)
 	(symbol
 		(lib_id "Sensor_Temperature:MCP9700Ax-ETT")
-		(at 76.2 25.4 0)
+		(at 78.74 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5038,7 +5642,7 @@
 		(fields_autoplaced yes)
 		(uuid "e46c4cf2-a3d3-4624-9bf9-ee3d57893a3b")
 		(property "Reference" "U2"
-			(at 67.31 24.1299 0)
+			(at 69.85 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5049,7 +5653,7 @@
 			)
 		)
 		(property "Value" "MCP9700Ax-ETT"
-			(at 67.31 26.6699 0)
+			(at 69.85 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5060,7 +5664,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 76.2 35.56 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5071,7 +5675,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP970X-Family-Data-Sheet-DS20001942.pdf"
-			(at 72.39 19.05 0)
+			(at 74.93 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5082,7 +5686,7 @@
 			)
 		)
 		(property "Description" "Low power, analog thermistor temperature sensor, ±2C accuracy, -40C to +125C, in SOT-23-3"
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5093,7 +5697,7 @@
 			)
 		)
 		(property "MFN" "Microchip Technology"
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5104,7 +5708,7 @@
 			)
 		)
 		(property "MFP" "MCP9700AT-E/TT"
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5115,7 +5719,7 @@
 			)
 		)
 		(property "S1PN" ""
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5126,7 +5730,7 @@
 			)
 		)
 		(property "S1PL" ""
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5137,7 +5741,7 @@
 			)
 		)
 		(property "S1PC" ""
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5148,7 +5752,7 @@
 			)
 		)
 		(property "S2PN" "MCP9700AT-E/TTCT-ND"
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5159,7 +5763,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/microchip-technology/MCP9700AT-E-TT/1228267"
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5170,7 +5774,7 @@
 			)
 		)
 		(property "S2PC" "0.37"
-			(at 76.2 25.4 0)
+			(at 78.74 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5200,7 +5804,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 69.85 71.12 0)
+		(at 72.39 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5211,7 +5815,7 @@
 		(fields_autoplaced yes)
 		(uuid "ea085038-cada-487f-8702-9c14f91341e1")
 		(property "Reference" "C3"
-			(at 73.66 69.8499 0)
+			(at 76.2 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5222,7 +5826,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 73.66 72.3899 0)
+			(at 76.2 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5233,7 +5837,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 70.8152 74.93 0)
+			(at 73.3552 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5244,7 +5848,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5255,7 +5859,7 @@
 			)
 		)
 		(property "Description" "1000 pF ±10% 50V Ceramic Capacitor C0G, NP0 0603 (1608 Metric)"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5266,7 +5870,7 @@
 			)
 		)
 		(property "MFN" "TDK"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5277,7 +5881,7 @@
 			)
 		)
 		(property "MFP" "C1608C0G1H102K080AA"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,7 +5892,7 @@
 			)
 		)
 		(property "S2PC" "0.08"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5299,7 +5903,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608C0G1H102K080AA/3951205?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQsWAFYmEkJPiz5i3AWKQyYAAwb4jMTvKrEYAGwXq2oA"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5310,7 +5914,7 @@
 			)
 		)
 		(property "S2PN" "445-13969-1-ND"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5321,7 +5925,7 @@
 			)
 		)
 		(property "S1PC" "0.08"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5332,7 +5936,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608C0G1H102K080AA?qs=6JAMGB%252BEdkz6us3GoEOFWA%3D%3D"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,7 +5947,7 @@
 			)
 		)
 		(property "S1PN" "810-C1608C0G1H102KAA"
-			(at 69.85 71.12 0)
+			(at 72.39 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5370,7 +5974,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 100.33 43.18 0)
+		(at 102.87 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5381,7 +5985,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed1a3abc-e364-4077-b0db-17837b350c2e")
 		(property "Reference" "C6"
-			(at 104.14 41.9099 0)
+			(at 106.68 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5392,7 +5996,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 104.14 44.4499 0)
+			(at 106.68 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5403,7 +6007,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 101.2952 46.99 0)
+			(at 103.8352 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5414,7 +6018,7 @@
 			)
 		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5425,7 +6029,7 @@
 			)
 		)
 		(property "Description" "0.1 µF ±10% 50V Ceramic Capacitor X7R 0603 (1608 Metric)"
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5436,7 +6040,7 @@
 			)
 		)
 		(property "MFN" "TDK"
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5447,7 +6051,7 @@
 			)
 		)
 		(property "MFP" "C1608X7R1H104K080AA"
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5458,7 +6062,7 @@
 			)
 		)
 		(property "S1PC" ""
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5469,7 +6073,7 @@
 			)
 		)
 		(property "S1PL" ""
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5480,7 +6084,7 @@
 			)
 		)
 		(property "S1PN" ""
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5491,7 +6095,7 @@
 			)
 		)
 		(property "S2PC" "0.08"
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5502,7 +6106,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608X7R1H104K080AA/513811?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADLUoIQySOmz4ipEJIB0YAAQBWgGIgmINhwCqAvqwDyKALI40WAK48cYggFoI0eaky4BMSQZLS0AKxGotFAA"
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5513,7 +6117,7 @@
 			)
 		)
 		(property "S2PN" "445-1314-1-ND"
-			(at 100.33 43.18 0)
+			(at 102.87 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5540,7 +6144,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 41.91 0)
+		(at 77.47 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5551,7 +6155,7 @@
 		(fields_autoplaced yes)
 		(uuid "ef0c1aa8-1339-4596-b732-84a1901bd949")
 		(property "Reference" "#PWR04"
-			(at 74.93 48.26 0)
+			(at 77.47 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5562,7 +6166,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 46.99 0)
+			(at 77.47 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5572,7 +6176,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 41.91 0)
+			(at 77.47 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5583,7 +6187,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 41.91 0)
+			(at 77.47 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5594,7 +6198,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 41.91 0)
+			(at 77.47 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5618,7 +6222,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 60.96 67.31 90)
+		(at 63.5 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5629,7 +6233,7 @@
 		(fields_autoplaced yes)
 		(uuid "fe381ced-1bc7-4bab-832b-0e4da5a896a9")
 		(property "Reference" "R3"
-			(at 60.96 60.96 90)
+			(at 63.5 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5639,7 +6243,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 60.96 63.5 90)
+			(at 63.5 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5649,7 +6253,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 60.96 69.088 90)
+			(at 63.5 75.438 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5660,7 +6264,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 60.96 67.31 0)
+			(at 63.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5671,7 +6275,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Moisture Resistant Thick Film"
-			(at 60.96 67.31 0)
+			(at 63.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5682,7 +6286,7 @@
 			)
 		)
 		(property "MFN" "YAGEO"
-			(at 60.96 67.31 90)
+			(at 63.5 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5693,7 +6297,7 @@
 			)
 		)
 		(property "MFP" "RC0603FR-0710KL"
-			(at 60.96 67.31 90)
+			(at 63.5 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5704,7 +6308,7 @@
 			)
 		)
 		(property "S1PC" "0.08"
-			(at 60.96 67.31 90)
+			(at 63.5 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5715,7 +6319,7 @@
 			)
 		)
 		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0201FR-0710KL?qs=FLc6udek5PS1AiJCgpc6bQ%3D%3D"
-			(at 60.96 67.31 90)
+			(at 63.5 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5726,7 +6330,7 @@
 			)
 		)
 		(property "S1PN" "603-RC0603FR-0710KL"
-			(at 60.96 67.31 90)
+			(at 63.5 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5737,7 +6341,7 @@
 			)
 		)
 		(property "S2PC" "0.08"
-			(at 60.96 67.31 90)
+			(at 63.5 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5748,7 +6352,7 @@
 			)
 		)
 		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0201FR-0710KL/1948870?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOABgHYAOEAXQIAcAXKEAZXYCcAlgDsA5iAC%2BBALQRoIZJHTZ8RUuHLNJIKQFYE81JlwFikMgCZNWy2ZABPNCJyEABGGoBrF3xxYBWdkI%2BTSA"
-			(at 60.96 67.31 90)
+			(at 63.5 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5759,7 +6363,7 @@
 			)
 		)
 		(property "S2PN" "311-10.0KMCT-ND"
-			(at 60.96 67.31 90)
+			(at 63.5 73.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
