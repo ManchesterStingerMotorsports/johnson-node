@@ -1602,12 +1602,6 @@
 		(uuid "700385fe-a5be-4302-9a09-4a851ebc6779")
 	)
 	(junction
-		(at 127 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77e5bba3-daf2-487f-bc0b-a79f602c71d8")
-	)
-	(junction
 		(at 54.61 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1636,6 +1630,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c17dbc01-398c-4645-bb31-e9b153618ee1")
+	)
+	(junction
+		(at 127 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cbba99cf-3192-46a9-ae2a-9b2fdf7462ad")
 	)
 	(junction
 		(at 30.48 24.13)
@@ -1681,7 +1681,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 67.31) (xy 144.78 67.31)
+			(xy 124.46 67.31) (xy 127 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2101,16 +2101,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 67.31) (xy 127 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8728185-a672-4207-8f5c-dacb4e869e6a")
-	)
-	(wire
-		(pts
 			(xy 30.48 24.13) (xy 33.02 24.13)
 		)
 		(stroke
@@ -2138,6 +2128,16 @@
 			(type default)
 		)
 		(uuid "d673c30d-4d7f-46ad-915a-eb723b5c02a9")
+	)
+	(wire
+		(pts
+			(xy 127 67.31) (xy 144.78 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d87a9bee-7389-446f-8425-7f5c7b225c49")
 	)
 	(wire
 		(pts
@@ -2627,174 +2627,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 120.65 67.31 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "40ea38e6-b52b-4475-9f7c-86dabbbeabe3")
-		(property "Reference" "R5"
-			(at 120.65 60.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 120.65 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 120.65 69.088 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-AF_51_ROHS_L"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Anti-Sulfur, Automotive AEC-Q200 Thick Film"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFN" "YAGEO"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP" "AF0603FR-07100KL"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PN" "603-AF0603FR-07100KL"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/AF0603FR-07100KL?qs=NgbZBzc1CyGfb0HsCE%252BpRw%3D%3D"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S1PC" "0.08"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PN" "13-AF0603FR-07100KLCT-ND"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/AF0603FR-07100KL/5900861?s=N4IgTCBcDaIJ4EMDmBTA9gAgIwAYcGsMAnFAZwEtSAXNIkAXQF8g"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "S2PC" "0.08"
-			(at 120.65 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "629867e6-9e35-42a2-afd6-2bcb0ddaec8e")
-		)
-		(pin "1"
-			(uuid "e81181fa-7720-46c4-8da9-06e430d0da39")
-		)
-		(instances
-			(project "Thermocouple"
-				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 20.32 24.13 0)
 		(unit 1)
@@ -2873,8 +2705,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 127 71.12 0)
+		(lib_id "Device:R")
+		(at 120.65 67.31 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2883,31 +2715,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4c12aeeb-4c0c-4647-9d24-936f4d3fe7c4")
-		(property "Reference" "C4"
-			(at 130.81 69.8499 0)
+		(uuid "6116e9c6-d6ba-4244-b6c0-5457f117cf1e")
+		(property "Reference" "R5"
+			(at 120.65 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1u"
-			(at 130.81 72.3899 0)
+		(property "Value" "10k"
+			(at 120.65 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 127.9652 74.93 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 120.65 65.532 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2917,8 +2747,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
-			(at 127 71.12 0)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2928,8 +2758,8 @@
 				)
 			)
 		)
-		(property "Description" "1 µF ±10% 50V Ceramic Capacitor X5R 0603 (1608 Metric)"
-			(at 127 71.12 0)
+		(property "Description" "10 kOhms ±1% 0.05W, 1/20W Chip Resistor 0201 (0603 Metric) Moisture Resistant Thick Film"
+			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2939,8 +2769,8 @@
 				)
 			)
 		)
-		(property "MFN" "TDK"
-			(at 127 71.12 0)
+		(property "MFN" "YAGEO"
+			(at 120.65 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2950,8 +2780,8 @@
 				)
 			)
 		)
-		(property "MFP" "C1608X5R1H105K080AB"
-			(at 127 71.12 0)
+		(property "MFP" "RC0603FR-0710KL"
+			(at 120.65 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2961,8 +2791,8 @@
 				)
 			)
 		)
-		(property "S2PC" "0.13"
-			(at 127 71.12 0)
+		(property "S1PC" "0.08"
+			(at 120.65 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2972,8 +2802,8 @@
 				)
 			)
 		)
-		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608JB1H105M080AB/3948500"
-			(at 127 71.12 0)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/YAGEO/RC0201FR-0710KL?qs=FLc6udek5PS1AiJCgpc6bQ%3D%3D"
+			(at 120.65 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2983,8 +2813,8 @@
 				)
 			)
 		)
-		(property "S2PN" "445-7468-1-ND"
-			(at 127 71.12 0)
+		(property "S1PN" "603-RC0603FR-0710KL"
+			(at 120.65 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2994,8 +2824,8 @@
 				)
 			)
 		)
-		(property "S1PN" "810-C1608X5R1H105K"
-			(at 127 71.12 0)
+		(property "S2PC" "0.08"
+			(at 120.65 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3005,8 +2835,8 @@
 				)
 			)
 		)
-		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608X5R1H105K080AB?qs=NRhsANhppD%252BLmxnPDqAv3A%3D%3D"
-			(at 127 71.12 0)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/yageo/RC0201FR-0710KL/1948870?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOABgHYAOEAXQIAcAXKEAZXYCcAlgDsA5iAC%2BBALQRoIZJHTZ8RUuHLNJIKQFYE81JlwFikMgCZNWy2ZABPNCJyEABGGoBrF3xxYBWdkI%2BTSA"
+			(at 120.65 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3016,8 +2846,8 @@
 				)
 			)
 		)
-		(property "S1PC" "0.18"
-			(at 127 71.12 0)
+		(property "S2PN" "311-10.0KMCT-ND"
+			(at 120.65 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3028,15 +2858,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "05ac71a5-48e2-4528-8a5d-a73e8013f677")
+			(uuid "b83b1f95-c8a4-48dd-993b-ad9a98085a74")
 		)
 		(pin "1"
-			(uuid "42871787-4f1e-46bf-9b9c-eae95e622067")
+			(uuid "8a9a533c-2dcf-45e4-9d3d-d12b7a94dae9")
 		)
 		(instances
 			(project "Thermocouple"
 				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
-					(reference "C4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -4101,6 +3931,176 @@
 			(project "Thermocouple"
 				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 127 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a51bcfdb-6156-471e-a875-eba6249d2d54")
+		(property "Reference" "C4"
+			(at 130.81 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 130.81 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 127.9652 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/specification/mlccspec_commercial_general_midvoltage_en.pdf"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 µF ±20% 25V Ceramic Capacitor X5R 0603 (1608 Metric)"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "TDK"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "C1608X5R1E106M080AC"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" "0.52"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" "https://www.mouser.co.uk/en/ProductDetail/TDK/C1608X5R1E106M080AC?qs=dfay7wIA1uGdHfZTkqsICA%3D%3D"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" "810-C1608X5R1E106M"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" "0.32"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" "https://www.digikey.co.uk/en/products/detail/tdk/C1608X5R1E106M080AC/3648585?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbXAFYBOAJlgHYQBdAgBwBcoQBlNgJwEsAdgHMQAXwJgAbAhDJI6bPiKkQAZhqwZzEO048BI8QWoAGWJVnzFuAsUhkwpgAQBWgGJNWHSCACqgvxsAPIoALI4aFgArrw4xiAAtBDQcqiYtioOILCw5ExiEiD5qSxQYKxlkE6mhUA"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" "445-9015-1-ND"
+			(at 127 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bb6225fa-05df-4984-bcdf-26976e34258a")
+		)
+		(pin "1"
+			(uuid "4375b68f-da87-43f6-b317-4ebb8f26407d")
+		)
+		(instances
+			(project "Thermocouple"
+				(path "/60841e86-8825-4560-bb65-4e9d345e325b"
+					(reference "C4")
 					(unit 1)
 				)
 			)
