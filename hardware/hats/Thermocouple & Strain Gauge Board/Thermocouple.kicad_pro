@@ -76,12 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "lib_footprint_mismatch|62250000|53750000|975374ac-a578-40ef-95b6-4af5a4358666|00000000-0000-0000-0000-000000000000",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -671,6 +666,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -683,7 +686,7 @@
         "uuid": "60841e86-8825-4560-bb65-4e9d345e325b"
       }
     ],
-    "used_designators": "#PWR1-22,#PWR31,#PWR86-87,#PWR105,C1-14,FB1,IC1,J1-4,J17,L1,R1-15,TC1-4,TH1,U1-3",
+    "used_designators": "#PWR1-22,#PWR31,#PWR86-87,#PWR105,C1-14,FB1,IC1,J1-4,J17,L1,R1-15,TC1-4,TH1,U1-6",
     "variants": []
   },
   "sheets": [
